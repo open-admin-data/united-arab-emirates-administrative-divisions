@@ -1,0 +1,33 @@
+{
+  "id": "AE01",
+  "level": 1,
+  "level_name": {
+    "local": "إمارة",
+    "en": "Emirate"
+  },
+  "name": {
+    "local": "أبوظبى",
+    "en": "Abu Dhabi",
+    "slug": "abu-dhabi"
+  },
+  "code": {
+    "id": "AE01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 29
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.896",
+    "lon": "53.774"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ae/emirates/abu-dhabi/",
+    "api": "https://openadmindata.org/api/ae/"
+  }
+}

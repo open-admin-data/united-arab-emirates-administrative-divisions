@@ -1,0 +1,45 @@
+{
+  "id": "AE05_umm-al-quwain",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "أم القيوين",
+    "en": "Umm Al Quwain",
+    "slug": "umm-al-quwain"
+  },
+  "code": {
+    "id": "AE05_umm-al-quwain",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE05",
+    "level": 1,
+    "name": {
+      "local": "أم القيوين",
+      "en": "Umm Al Quwain",
+      "slug": "umm-al-quwain"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE05",
+      "level": 1,
+      "name": {
+        "local": "أم القيوين",
+        "en": "Umm Al Quwain",
+        "slug": "umm-al-quwain"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.552",
+    "lon": "55.547"
+  },
+  "metadata": {},
+  "source": {}
+}

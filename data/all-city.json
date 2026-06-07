@@ -1,0 +1,4817 @@
+[
+  {
+    "id": "AE01_abu-dhabi",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "أبوظبي",
+      "en": "Abu Dhabi",
+      "slug": "abu-dhabi"
+    },
+    "code": {
+      "id": "AE01_abu-dhabi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.454",
+      "lon": "54.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_abu-al-abyad",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "أبو الأبيض",
+      "en": "Abu al Abyad",
+      "slug": "abu-al-abyad"
+    },
+    "code": {
+      "id": "AE01_abu-al-abyad",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.224",
+      "lon": "53.798"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_abu-dhabi-gate-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة بوابة أبوظبي",
+      "en": "Abu Dhabi Gate City",
+      "slug": "abu-dhabi-gate-city"
+    },
+    "code": {
+      "id": "AE01_abu-dhabi-gate-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.454",
+      "lon": "54.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-ain",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "العين",
+      "en": "Al Ain",
+      "slug": "al-ain"
+    },
+    "code": {
+      "id": "AE01_al-ain",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.225",
+      "lon": "55.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-ajban",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "العجبان",
+      "en": "Al Ajban",
+      "slug": "al-ajban"
+    },
+    "code": {
+      "id": "AE01_al-ajban",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-aryam",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الاريام",
+      "en": "Al Aryam",
+      "slug": "al-aryam"
+    },
+    "code": {
+      "id": "AE01_al-aryam",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.312",
+      "lon": "54.217"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-danah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الدانة",
+      "en": "Al Danah",
+      "slug": "al-danah"
+    },
+    "code": {
+      "id": "AE01_al-danah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.485",
+      "lon": "54.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-faqa",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الفقع",
+      "en": "Al Faqa",
+      "slug": "al-faqa"
+    },
+    "code": {
+      "id": "AE01_al-faqa",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.337",
+      "lon": "54.997"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-mirfa",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "المرفأ",
+      "en": "Al Mirfa",
+      "slug": "al-mirfa"
+    },
+    "code": {
+      "id": "AE01_al-mirfa",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.624",
+      "lon": "54.583"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-shamkhah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الشامخة",
+      "en": "Al Shamkhah",
+      "slug": "al-shamkhah"
+    },
+    "code": {
+      "id": "AE01_al-shamkhah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.378",
+      "lon": "54.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-shuwaib",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الشويب",
+      "en": "Al Shuwaib",
+      "slug": "al-shuwaib"
+    },
+    "code": {
+      "id": "AE01_al-shuwaib",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.378",
+      "lon": "54.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_al-yahar",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "اليحر",
+      "en": "Al Yahar",
+      "slug": "al-yahar"
+    },
+    "code": {
+      "id": "AE01_al-yahar",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.178",
+      "lon": "51.995"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_baniyas",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "بني ياس",
+      "en": "Baniyas",
+      "slug": "baniyas"
+    },
+    "code": {
+      "id": "AE01_baniyas",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_dalma",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دلما",
+      "en": "Dalma",
+      "slug": "dalma"
+    },
+    "code": {
+      "id": "AE01_dalma",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_ghayathi",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "غياثي",
+      "en": "Ghayathi",
+      "slug": "ghayathi"
+    },
+    "code": {
+      "id": "AE01_ghayathi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_habshan",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "حبشان",
+      "en": "Habshan",
+      "slug": "habshan"
+    },
+    "code": {
+      "id": "AE01_habshan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_khalifa-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة خليفة",
+      "en": "Khalifa City",
+      "slug": "khalifa-city"
+    },
+    "code": {
+      "id": "AE01_khalifa-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.42",
+      "lon": "54.575"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_khalifa-city-c",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "C مدينة خليفة",
+      "en": "Khalifa City C",
+      "slug": "khalifa-city-c"
+    },
+    "code": {
+      "id": "AE01_khalifa-city-c",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.697",
+      "lon": "54.894"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_liwa-oasis",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "واحة ليوا",
+      "en": "Liwa Oasis",
+      "slug": "liwa-oasis"
+    },
+    "code": {
+      "id": "AE01_liwa-oasis",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_madinat-zayed",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة زايد",
+      "en": "Madinat Zayed",
+      "slug": "madinat-zayed"
+    },
+    "code": {
+      "id": "AE01_madinat-zayed",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_marawah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مروح",
+      "en": "Marawah",
+      "slug": "marawah"
+    },
+    "code": {
+      "id": "AE01_marawah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_masdar-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة مصدر",
+      "en": "Masdar City",
+      "slug": "masdar-city"
+    },
+    "code": {
+      "id": "AE01_masdar-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_mohammed-bin-zayed-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة محمد بن زايد",
+      "en": "Mohammed Bin Zayed City",
+      "slug": "mohammed-bin-zayed-city"
+    },
+    "code": {
+      "id": "AE01_mohammed-bin-zayed-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.34",
+      "lon": "54.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_mussaffah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مصفح",
+      "en": "Mussaffah",
+      "slug": "mussaffah"
+    },
+    "code": {
+      "id": "AE01_mussaffah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_nahil",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "نهيل",
+      "en": "Nahil",
+      "slug": "nahil"
+    },
+    "code": {
+      "id": "AE01_nahil",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_ruwais",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الرويس",
+      "en": "Ruwais",
+      "slug": "ruwais"
+    },
+    "code": {
+      "id": "AE01_ruwais",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_shakhbout-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة شخبوط",
+      "en": "Shakhbout City",
+      "slug": "shakhbout-city"
+    },
+    "code": {
+      "id": "AE01_shakhbout-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.359",
+      "lon": "54.632"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_sila",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "السلع",
+      "en": "Sila",
+      "slug": "sila"
+    },
+    "code": {
+      "id": "AE01_sila",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE01_sweihan",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "سويحان",
+      "en": "Sweihan",
+      "slug": "sweihan"
+    },
+    "code": {
+      "id": "AE01_sweihan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE01",
+        "level": 1,
+        "name": {
+          "local": "أبوظبى",
+          "en": "Abu Dhabi",
+          "slug": "abu-dhabi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE04_ajman",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "عجمان",
+      "en": "Ajman",
+      "slug": "ajman"
+    },
+    "code": {
+      "id": "AE04_ajman",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE04",
+      "level": 1,
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE04",
+        "level": 1,
+        "name": {
+          "local": "عجمان",
+          "en": "Ajman",
+          "slug": "ajman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.394",
+      "lon": "55.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE04_al-manama",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "المنامة",
+      "en": "Al Manama",
+      "slug": "al-manama"
+    },
+    "code": {
+      "id": "AE04_al-manama",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE04",
+      "level": 1,
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE04",
+        "level": 1,
+        "name": {
+          "local": "عجمان",
+          "en": "Ajman",
+          "slug": "ajman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.912",
+      "lon": "55.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE04_masfut",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مصفوت",
+      "en": "Masfut",
+      "slug": "masfut"
+    },
+    "code": {
+      "id": "AE04_masfut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE04",
+      "level": 1,
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE04",
+        "level": 1,
+        "name": {
+          "local": "عجمان",
+          "en": "Ajman",
+          "slug": "ajman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.815",
+      "lon": "56.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-awir",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "العوير",
+      "en": "Al Awir",
+      "slug": "al-awir"
+    },
+    "code": {
+      "id": "AE02_al-awir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-khawaneej",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الخوانيج",
+      "en": "Al Khawaneej",
+      "slug": "al-khawaneej"
+    },
+    "code": {
+      "id": "AE02_al-khawaneej",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.469",
+      "lon": "54.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-lisaili",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الليسيلي",
+      "en": "Al Lisaili",
+      "slug": "al-lisaili"
+    },
+    "code": {
+      "id": "AE02_al-lisaili",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-quoz",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "القوز",
+      "en": "Al Quoz",
+      "slug": "al-quoz"
+    },
+    "code": {
+      "id": "AE02_al-quoz",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.421",
+      "lon": "54.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-ras",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الراس",
+      "en": "Al Ras",
+      "slug": "al-ras"
+    },
+    "code": {
+      "id": "AE02_al-ras",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.462",
+      "lon": "54.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-ruwayyah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الروية",
+      "en": "Al Ruwayyah",
+      "slug": "al-ruwayyah"
+    },
+    "code": {
+      "id": "AE02_al-ruwayyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.136",
+      "lon": "52.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-shindagha",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الشندغة",
+      "en": "Al Shindagha",
+      "slug": "al-shindagha"
+    },
+    "code": {
+      "id": "AE02_al-shindagha",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.378",
+      "lon": "54.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_city-of-arabia",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة العرب",
+      "en": "City of Arabia",
+      "slug": "city-of-arabia"
+    },
+    "code": {
+      "id": "AE02_city-of-arabia",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_citywalk",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "سيتي ووك",
+      "en": "Citywalk",
+      "slug": "citywalk"
+    },
+    "code": {
+      "id": "AE02_citywalk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_deira",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "ديرة",
+      "en": "Deira",
+      "slug": "deira"
+    },
+    "code": {
+      "id": "AE02_deira",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dragon-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة التنين",
+      "en": "Dragon City",
+      "slug": "dragon-city"
+    },
+    "code": {
+      "id": "AE02_dragon-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دبي",
+      "en": "Dubai",
+      "slug": "dubai"
+    },
+    "code": {
+      "id": "AE02_dubai",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-festival-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دبي فستيفال سيتي",
+      "en": "Dubai Festival City",
+      "slug": "dubai-festival-city"
+    },
+    "code": {
+      "id": "AE02_dubai-festival-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-golf-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للجولف",
+      "en": "Dubai Golf City",
+      "slug": "dubai-golf-city"
+    },
+    "code": {
+      "id": "AE02_dubai-golf-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-healthcare-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي الطبية",
+      "en": "Dubai Healthcare City",
+      "slug": "dubai-healthcare-city"
+    },
+    "code": {
+      "id": "AE02_dubai-healthcare-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-industrial-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي الصناعية",
+      "en": "Dubai Industrial City",
+      "slug": "dubai-industrial-city"
+    },
+    "code": {
+      "id": "AE02_dubai-industrial-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-internet-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للإنترنت",
+      "en": "Dubai Internet City",
+      "slug": "dubai-internet-city"
+    },
+    "code": {
+      "id": "AE02_dubai-internet-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-media-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للإعلام",
+      "en": "Dubai Media City",
+      "slug": "dubai-media-city"
+    },
+    "code": {
+      "id": "AE02_dubai-media-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-production-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للإنتاج",
+      "en": "Dubai Production City",
+      "slug": "dubai-production-city"
+    },
+    "code": {
+      "id": "AE02_dubai-production-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-sports-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي الرياضية",
+      "en": "Dubai Sports City",
+      "slug": "dubai-sports-city"
+    },
+    "code": {
+      "id": "AE02_dubai-sports-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-studio-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للاستوديوهات",
+      "en": "Dubai Studio City",
+      "slug": "dubai-studio-city"
+    },
+    "code": {
+      "id": "AE02_dubai-studio-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-sustainable-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي المستدامة",
+      "en": "Dubai Sustainable City",
+      "slug": "dubai-sustainable-city"
+    },
+    "code": {
+      "id": "AE02_dubai-sustainable-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_expo-2020",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "إكسبو 2020",
+      "en": "Expo 2020",
+      "slug": "expo-2020"
+    },
+    "code": {
+      "id": "AE02_expo-2020",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_global-village",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "القرية العالمية",
+      "en": "Global Village",
+      "slug": "global-village"
+    },
+    "code": {
+      "id": "AE02_global-village",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_hatta",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "حتا",
+      "en": "Hatta",
+      "slug": "hatta"
+    },
+    "code": {
+      "id": "AE02_hatta",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.798",
+      "lon": "56.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_international-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "المدينة العالمية",
+      "en": "International City",
+      "slug": "international-city"
+    },
+    "code": {
+      "id": "AE02_international-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_jaddaf",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الجداف",
+      "en": "Jaddaf",
+      "slug": "jaddaf"
+    },
+    "code": {
+      "id": "AE02_jaddaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_jebel-ali",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "جبل علي",
+      "en": "Jebel Ali",
+      "slug": "jebel-ali"
+    },
+    "code": {
+      "id": "AE02_jebel-ali",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_jumeirah-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة جميرا",
+      "en": "Jumeirah City",
+      "slug": "jumeirah-city"
+    },
+    "code": {
+      "id": "AE02_jumeirah-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_lahbab",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "لهباب",
+      "en": "Lahbab",
+      "slug": "lahbab"
+    },
+    "code": {
+      "id": "AE02_lahbab",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_meaisem",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "معيصم",
+      "en": "Me'aisem",
+      "slug": "meaisem"
+    },
+    "code": {
+      "id": "AE02_meaisem",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_mirdiff",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مردف",
+      "en": "Mirdiff",
+      "slug": "mirdiff"
+    },
+    "code": {
+      "id": "AE02_mirdiff",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_mohammed-bin-rashid-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة محمد بن راشد",
+      "en": "Mohammed Bin Rashid City",
+      "slug": "mohammed-bin-rashid-city"
+    },
+    "code": {
+      "id": "AE02_mohammed-bin-rashid-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.34",
+      "lon": "54.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_al-badiyah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "البدية",
+      "en": "Al Badiyah",
+      "slug": "al-badiyah"
+    },
+    "code": {
+      "id": "AE07_al-badiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.438",
+      "lon": "56.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_al-bithnah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "البثنة",
+      "en": "Al Bithnah",
+      "slug": "al-bithnah"
+    },
+    "code": {
+      "id": "AE07_al-bithnah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.187",
+      "lon": "54.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_al-halah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الحلاه",
+      "en": "Al Halah",
+      "slug": "al-halah"
+    },
+    "code": {
+      "id": "AE07_al-halah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.276",
+      "lon": "54.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_dadna",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "ضدنا",
+      "en": "Dadna",
+      "slug": "dadna"
+    },
+    "code": {
+      "id": "AE07_dadna",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.523",
+      "lon": "56.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_dibba-al-fujairah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دبا الفجيرة",
+      "en": "Dibba Al Fujairah",
+      "slug": "dibba-al-fujairah"
+    },
+    "code": {
+      "id": "AE07_dibba-al-fujairah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.602",
+      "lon": "56.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_fujairah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الفجيرة",
+      "en": "Fujairah",
+      "slug": "fujairah"
+    },
+    "code": {
+      "id": "AE07_fujairah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.124",
+      "lon": "56.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_mirbah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مربح",
+      "en": "Mirbah",
+      "slug": "mirbah"
+    },
+    "code": {
+      "id": "AE07_mirbah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.276",
+      "lon": "56.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_qidfa",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "قدفع",
+      "en": "Qidfa",
+      "slug": "qidfa"
+    },
+    "code": {
+      "id": "AE07_qidfa",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.264",
+      "lon": "56.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_wadi-ghub",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "وادي الغب",
+      "en": "Wadi Ghub",
+      "slug": "wadi-ghub"
+    },
+    "code": {
+      "id": "AE07_wadi-ghub",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.264",
+      "lon": "56.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_adhen",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "اذن",
+      "en": "Adhen",
+      "slug": "adhen"
+    },
+    "code": {
+      "id": "AE06_adhen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-hamraniyah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الحمرانية",
+      "en": "Al Hamraniyah",
+      "slug": "al-hamraniyah"
+    },
+    "code": {
+      "id": "AE06_al-hamraniyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.276",
+      "lon": "54.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-jazirah-al-hamra",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الجزيرة الحمراء",
+      "en": "Al Jazirah Al Hamra",
+      "slug": "al-jazirah-al-hamra"
+    },
+    "code": {
+      "id": "AE06_al-jazirah-al-hamra",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-jeer",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الجير",
+      "en": "Al Jeer",
+      "slug": "al-jeer"
+    },
+    "code": {
+      "id": "AE06_al-jeer",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.036",
+      "lon": "56.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-qor",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "القور",
+      "en": "Al Qor",
+      "slug": "al-qor"
+    },
+    "code": {
+      "id": "AE06_al-qor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-qusaidat",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "القسيدات",
+      "en": "Al Qusaidat",
+      "slug": "al-qusaidat"
+    },
+    "code": {
+      "id": "AE06_al-qusaidat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.421",
+      "lon": "54.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-rams",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الرامس",
+      "en": "Al Rams",
+      "slug": "al-rams"
+    },
+    "code": {
+      "id": "AE06_al-rams",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.462",
+      "lon": "54.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_asimah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "أعسمة",
+      "en": "Asimah",
+      "slug": "asimah"
+    },
+    "code": {
+      "id": "AE06_asimah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_digdaga",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الدقداقة",
+      "en": "Digdaga",
+      "slug": "digdaga"
+    },
+    "code": {
+      "id": "AE06_digdaga",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_ghalilah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "غليلة",
+      "en": "Ghalilah",
+      "slug": "ghalilah"
+    },
+    "code": {
+      "id": "AE06_ghalilah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.997",
+      "lon": "56.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_ghayl",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الغيل",
+      "en": "Ghayl",
+      "slug": "ghayl"
+    },
+    "code": {
+      "id": "AE06_ghayl",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_huwaylat",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الحويلات",
+      "en": "Huwaylat",
+      "slug": "huwaylat"
+    },
+    "code": {
+      "id": "AE06_huwaylat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_khatt",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "خت",
+      "en": "Khatt",
+      "slug": "khatt"
+    },
+    "code": {
+      "id": "AE06_khatt",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.635",
+      "lon": "55.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_khor-khwair",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "خور خوير",
+      "en": "Khor Khwair",
+      "slug": "khor-khwair"
+    },
+    "code": {
+      "id": "AE06_khor-khwair",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.966",
+      "lon": "56.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_masafi",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مسافي",
+      "en": "Masafi",
+      "slug": "masafi"
+    },
+    "code": {
+      "id": "AE06_masafi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_ras-al-khaimah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "رأس الخيمة",
+      "en": "Ras Al Khaimah",
+      "slug": "ras-al-khaimah"
+    },
+    "code": {
+      "id": "AE06_ras-al-khaimah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.774",
+      "lon": "55.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_shaam",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "شعم",
+      "en": "Sha'am",
+      "slug": "shaam"
+    },
+    "code": {
+      "id": "AE06_shaam",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.029",
+      "lon": "56.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_wadi-shah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "وادي شحة",
+      "en": "Wadi Shah",
+      "slug": "wadi-shah"
+    },
+    "code": {
+      "id": "AE06_wadi-shah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_al-bataeh",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "البطائح",
+      "en": "Al Bataeh",
+      "slug": "al-bataeh"
+    },
+    "code": {
+      "id": "AE03_al-bataeh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.438",
+      "lon": "56.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_al-hamriyah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الحمرية",
+      "en": "Al Hamriyah",
+      "slug": "al-hamriyah"
+    },
+    "code": {
+      "id": "AE03_al-hamriyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.276",
+      "lon": "54.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_al-madam",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "المدام",
+      "en": "Al Madam",
+      "slug": "al-madam"
+    },
+    "code": {
+      "id": "AE03_al-madam",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.912",
+      "lon": "55.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_dhaid",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الذيد",
+      "en": "Dhaid",
+      "slug": "dhaid"
+    },
+    "code": {
+      "id": "AE03_dhaid",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.329",
+      "lon": "55.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_dibba-al-hisn",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دبا الحصن",
+      "en": "Dibba Al-Hisn",
+      "slug": "dibba-al-hisn"
+    },
+    "code": {
+      "id": "AE03_dibba-al-hisn",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.602",
+      "lon": "56.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_kalba",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "كلباء",
+      "en": "Kalba",
+      "slug": "kalba"
+    },
+    "code": {
+      "id": "AE03_kalba",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.051",
+      "lon": "56.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_khor-fakkan",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "خورفكان",
+      "en": "Khor Fakkan",
+      "slug": "khor-fakkan"
+    },
+    "code": {
+      "id": "AE03_khor-fakkan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.349",
+      "lon": "56.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_mleiha",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مليحة",
+      "en": "Mleiha",
+      "slug": "mleiha"
+    },
+    "code": {
+      "id": "AE03_mleiha",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.329",
+      "lon": "55.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_sharjah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الشارقة",
+      "en": "Sharjah",
+      "slug": "sharjah"
+    },
+    "code": {
+      "id": "AE03_sharjah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.346",
+      "lon": "55.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_zubarah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الزبارة",
+      "en": "Zubarah",
+      "slug": "zubarah"
+    },
+    "code": {
+      "id": "AE03_zubarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.329",
+      "lon": "55.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE05_al-rafaah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الراعفة",
+      "en": "Al Rafaah",
+      "slug": "al-rafaah"
+    },
+    "code": {
+      "id": "AE05_al-rafaah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE05",
+      "level": 1,
+      "name": {
+        "local": "أم القيوين",
+        "en": "Umm Al Quwain",
+        "slug": "umm-al-quwain"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE05",
+        "level": 1,
+        "name": {
+          "local": "أم القيوين",
+          "en": "Umm Al Quwain",
+          "slug": "umm-al-quwain"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.462",
+      "lon": "54.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE05_al-rashidya",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الراشدية",
+      "en": "Al Rashidya",
+      "slug": "al-rashidya"
+    },
+    "code": {
+      "id": "AE05_al-rashidya",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE05",
+      "level": 1,
+      "name": {
+        "local": "أم القيوين",
+        "en": "Umm Al Quwain",
+        "slug": "umm-al-quwain"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE05",
+        "level": 1,
+        "name": {
+          "local": "أم القيوين",
+          "en": "Umm Al Quwain",
+          "slug": "umm-al-quwain"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.462",
+      "lon": "54.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE05_al-salamah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "السلمة",
+      "en": "Al Salamah",
+      "slug": "al-salamah"
+    },
+    "code": {
+      "id": "AE05_al-salamah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE05",
+      "level": 1,
+      "name": {
+        "local": "أم القيوين",
+        "en": "Umm Al Quwain",
+        "slug": "umm-al-quwain"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE05",
+        "level": 1,
+        "name": {
+          "local": "أم القيوين",
+          "en": "Umm Al Quwain",
+          "slug": "umm-al-quwain"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.436",
+      "lon": "54.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE05_falaj-al-mualla",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "فلج المعلا",
+      "en": "Falaj Al Mualla",
+      "slug": "falaj-al-mualla"
+    },
+    "code": {
+      "id": "AE05_falaj-al-mualla",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE05",
+      "level": 1,
+      "name": {
+        "local": "أم القيوين",
+        "en": "Umm Al Quwain",
+        "slug": "umm-al-quwain"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE05",
+        "level": 1,
+        "name": {
+          "local": "أم القيوين",
+          "en": "Umm Al Quwain",
+          "slug": "umm-al-quwain"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.486",
+      "lon": "55.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE05_umm-al-quwain",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "أم القيوين",
+      "en": "Umm Al Quwain",
+      "slug": "umm-al-quwain"
+    },
+    "code": {
+      "id": "AE05_umm-al-quwain",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE05",
+      "level": 1,
+      "name": {
+        "local": "أم القيوين",
+        "en": "Umm Al Quwain",
+        "slug": "umm-al-quwain"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE05",
+        "level": 1,
+        "name": {
+          "local": "أم القيوين",
+          "en": "Umm Al Quwain",
+          "slug": "umm-al-quwain"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.552",
+      "lon": "55.547"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

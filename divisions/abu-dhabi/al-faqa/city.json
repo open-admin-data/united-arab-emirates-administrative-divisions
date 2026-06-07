@@ -1,0 +1,45 @@
+{
+  "id": "AE01_al-faqa",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الفقع",
+    "en": "Al Faqa",
+    "slug": "al-faqa"
+  },
+  "code": {
+    "id": "AE01_al-faqa",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE01",
+    "level": 1,
+    "name": {
+      "local": "أبوظبى",
+      "en": "Abu Dhabi",
+      "slug": "abu-dhabi"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.337",
+    "lon": "54.997"
+  },
+  "metadata": {},
+  "source": {}
+}

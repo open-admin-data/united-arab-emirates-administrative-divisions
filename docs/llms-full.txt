@@ -1,0 +1,25 @@
+# United Arab Emirates Administrative Divisions — Full Reference
+
+> Last updated: 2026-06-07. License: CC-BY-4.0.
+
+## Per-Emirate Data Files
+
+- [Abu Dhabi](https://github.com/open-admin-data/united-arab-emirates-administrative-divisions/blob/main/docs/llms-full/abu-dhabi.txt) — 29 citys
+- [Dubai](https://github.com/open-admin-data/united-arab-emirates-administrative-divisions/blob/main/docs/llms-full/dubai.txt) — 33 citys
+- [Sharjah](https://github.com/open-admin-data/united-arab-emirates-administrative-divisions/blob/main/docs/llms-full/sharjah.txt) — 10 citys
+- [Ajman](https://github.com/open-admin-data/united-arab-emirates-administrative-divisions/blob/main/docs/llms-full/ajman.txt) — 3 citys
+- [Umm Al Quwain](https://github.com/open-admin-data/united-arab-emirates-administrative-divisions/blob/main/docs/llms-full/umm-al-quwain.txt) — 5 citys
+- [Ras Al Khaimah](https://github.com/open-admin-data/united-arab-emirates-administrative-divisions/blob/main/docs/llms-full/ras-al-khaimah.txt) — 18 citys
+- [Fujairah](https://github.com/open-admin-data/united-arab-emirates-administrative-divisions/blob/main/docs/llms-full/fujairah.txt) — 9 citys
+
+## Summary
+
+| Emirate | Citys | 
+|---|---|
+| Abu Dhabi | 29 | 
+| Dubai | 33 | 
+| Sharjah | 10 | 
+| Ajman | 3 | 
+| Umm Al Quwain | 5 | 
+| Ras Al Khaimah | 18 | 
+| Fujairah | 9 | 

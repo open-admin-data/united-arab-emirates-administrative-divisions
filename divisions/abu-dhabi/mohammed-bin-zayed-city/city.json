@@ -1,0 +1,45 @@
+{
+  "id": "AE01_mohammed-bin-zayed-city",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "مدينة محمد بن زايد",
+    "en": "Mohammed Bin Zayed City",
+    "slug": "mohammed-bin-zayed-city"
+  },
+  "code": {
+    "id": "AE01_mohammed-bin-zayed-city",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE01",
+    "level": 1,
+    "name": {
+      "local": "أبوظبى",
+      "en": "Abu Dhabi",
+      "slug": "abu-dhabi"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.34",
+    "lon": "54.552"
+  },
+  "metadata": {},
+  "source": {}
+}

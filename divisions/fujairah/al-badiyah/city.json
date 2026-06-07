@@ -1,0 +1,45 @@
+{
+  "id": "AE07_al-badiyah",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "البدية",
+    "en": "Al Badiyah",
+    "slug": "al-badiyah"
+  },
+  "code": {
+    "id": "AE07_al-badiyah",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE07",
+    "level": 1,
+    "name": {
+      "local": "الفجيرة",
+      "en": "Fujairah",
+      "slug": "fujairah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.438",
+    "lon": "56.343"
+  },
+  "metadata": {},
+  "source": {}
+}

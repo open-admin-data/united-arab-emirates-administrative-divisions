@@ -1,0 +1,34 @@
+# Umm Al Quwain — United Arab Emirates Administrative Divisions
+
+> 5 citys
+> Code: AE05
+> Coordinates: 25.486, 55.729
+> Last updated: 2026-06-07. License: CC-BY-4.0.
+
+## Citys
+
+### الراعفة (Al Rafaah)
+
+Code: AE05_al-rafaah, Coordinates: 24.462, 54.31
+
+
+### الراشدية (Al Rashidya)
+
+Code: AE05_al-rashidya, Coordinates: 24.462, 54.31
+
+
+### السلمة (Al Salamah)
+
+Code: AE05_al-salamah, Coordinates: 24.436, 54.427
+
+
+### فلج المعلا (Falaj Al Mualla)
+
+Code: AE05_falaj-al-mualla, Coordinates: 25.486, 55.729
+
+
+### أم القيوين (Umm Al Quwain)
+
+Code: AE05_umm-al-quwain, Coordinates: 25.552, 55.547
+
+

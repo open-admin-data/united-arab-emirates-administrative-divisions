@@ -1,0 +1,45 @@
+{
+  "id": "AE03_al-hamriyah",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الحمرية",
+    "en": "Al Hamriyah",
+    "slug": "al-hamriyah"
+  },
+  "code": {
+    "id": "AE03_al-hamriyah",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE03",
+    "level": 1,
+    "name": {
+      "local": "الشارقة",
+      "en": "Sharjah",
+      "slug": "sharjah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.276",
+    "lon": "54.787"
+  },
+  "metadata": {},
+  "source": {}
+}

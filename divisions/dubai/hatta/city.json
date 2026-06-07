@@ -1,0 +1,45 @@
+{
+  "id": "AE02_hatta",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "حتا",
+    "en": "Hatta",
+    "slug": "hatta"
+  },
+  "code": {
+    "id": "AE02_hatta",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE02",
+    "level": 1,
+    "name": {
+      "local": "دبى",
+      "en": "Dubai",
+      "slug": "dubai"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.798",
+    "lon": "56.121"
+  },
+  "metadata": {},
+  "source": {}
+}

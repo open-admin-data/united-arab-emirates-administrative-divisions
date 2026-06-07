@@ -1,0 +1,1487 @@
+[
+  {
+    "id": "AE02_al-awir",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "العوير",
+      "en": "Al Awir",
+      "slug": "al-awir"
+    },
+    "code": {
+      "id": "AE02_al-awir",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-khawaneej",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الخوانيج",
+      "en": "Al Khawaneej",
+      "slug": "al-khawaneej"
+    },
+    "code": {
+      "id": "AE02_al-khawaneej",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.469",
+      "lon": "54.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-lisaili",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الليسيلي",
+      "en": "Al Lisaili",
+      "slug": "al-lisaili"
+    },
+    "code": {
+      "id": "AE02_al-lisaili",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-quoz",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "القوز",
+      "en": "Al Quoz",
+      "slug": "al-quoz"
+    },
+    "code": {
+      "id": "AE02_al-quoz",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.421",
+      "lon": "54.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-ras",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الراس",
+      "en": "Al Ras",
+      "slug": "al-ras"
+    },
+    "code": {
+      "id": "AE02_al-ras",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.462",
+      "lon": "54.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-ruwayyah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الروية",
+      "en": "Al Ruwayyah",
+      "slug": "al-ruwayyah"
+    },
+    "code": {
+      "id": "AE02_al-ruwayyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.136",
+      "lon": "52.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_al-shindagha",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الشندغة",
+      "en": "Al Shindagha",
+      "slug": "al-shindagha"
+    },
+    "code": {
+      "id": "AE02_al-shindagha",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.378",
+      "lon": "54.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_city-of-arabia",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة العرب",
+      "en": "City of Arabia",
+      "slug": "city-of-arabia"
+    },
+    "code": {
+      "id": "AE02_city-of-arabia",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_citywalk",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "سيتي ووك",
+      "en": "Citywalk",
+      "slug": "citywalk"
+    },
+    "code": {
+      "id": "AE02_citywalk",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_deira",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "ديرة",
+      "en": "Deira",
+      "slug": "deira"
+    },
+    "code": {
+      "id": "AE02_deira",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dragon-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة التنين",
+      "en": "Dragon City",
+      "slug": "dragon-city"
+    },
+    "code": {
+      "id": "AE02_dragon-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دبي",
+      "en": "Dubai",
+      "slug": "dubai"
+    },
+    "code": {
+      "id": "AE02_dubai",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-festival-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دبي فستيفال سيتي",
+      "en": "Dubai Festival City",
+      "slug": "dubai-festival-city"
+    },
+    "code": {
+      "id": "AE02_dubai-festival-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-golf-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للجولف",
+      "en": "Dubai Golf City",
+      "slug": "dubai-golf-city"
+    },
+    "code": {
+      "id": "AE02_dubai-golf-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-healthcare-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي الطبية",
+      "en": "Dubai Healthcare City",
+      "slug": "dubai-healthcare-city"
+    },
+    "code": {
+      "id": "AE02_dubai-healthcare-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-industrial-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي الصناعية",
+      "en": "Dubai Industrial City",
+      "slug": "dubai-industrial-city"
+    },
+    "code": {
+      "id": "AE02_dubai-industrial-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-internet-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للإنترنت",
+      "en": "Dubai Internet City",
+      "slug": "dubai-internet-city"
+    },
+    "code": {
+      "id": "AE02_dubai-internet-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-media-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للإعلام",
+      "en": "Dubai Media City",
+      "slug": "dubai-media-city"
+    },
+    "code": {
+      "id": "AE02_dubai-media-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-production-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للإنتاج",
+      "en": "Dubai Production City",
+      "slug": "dubai-production-city"
+    },
+    "code": {
+      "id": "AE02_dubai-production-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-sports-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي الرياضية",
+      "en": "Dubai Sports City",
+      "slug": "dubai-sports-city"
+    },
+    "code": {
+      "id": "AE02_dubai-sports-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-studio-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي للاستوديوهات",
+      "en": "Dubai Studio City",
+      "slug": "dubai-studio-city"
+    },
+    "code": {
+      "id": "AE02_dubai-studio-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_dubai-sustainable-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة دبي المستدامة",
+      "en": "Dubai Sustainable City",
+      "slug": "dubai-sustainable-city"
+    },
+    "code": {
+      "id": "AE02_dubai-sustainable-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.265",
+      "lon": "55.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_expo-2020",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "إكسبو 2020",
+      "en": "Expo 2020",
+      "slug": "expo-2020"
+    },
+    "code": {
+      "id": "AE02_expo-2020",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_global-village",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "القرية العالمية",
+      "en": "Global Village",
+      "slug": "global-village"
+    },
+    "code": {
+      "id": "AE02_global-village",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_hatta",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "حتا",
+      "en": "Hatta",
+      "slug": "hatta"
+    },
+    "code": {
+      "id": "AE02_hatta",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.798",
+      "lon": "56.121"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_international-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "المدينة العالمية",
+      "en": "International City",
+      "slug": "international-city"
+    },
+    "code": {
+      "id": "AE02_international-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_jaddaf",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الجداف",
+      "en": "Jaddaf",
+      "slug": "jaddaf"
+    },
+    "code": {
+      "id": "AE02_jaddaf",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_jebel-ali",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "جبل علي",
+      "en": "Jebel Ali",
+      "slug": "jebel-ali"
+    },
+    "code": {
+      "id": "AE02_jebel-ali",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_jumeirah-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة جميرا",
+      "en": "Jumeirah City",
+      "slug": "jumeirah-city"
+    },
+    "code": {
+      "id": "AE02_jumeirah-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_lahbab",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "لهباب",
+      "en": "Lahbab",
+      "slug": "lahbab"
+    },
+    "code": {
+      "id": "AE02_lahbab",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_meaisem",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "معيصم",
+      "en": "Me'aisem",
+      "slug": "meaisem"
+    },
+    "code": {
+      "id": "AE02_meaisem",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_mirdiff",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مردف",
+      "en": "Mirdiff",
+      "slug": "mirdiff"
+    },
+    "code": {
+      "id": "AE02_mirdiff",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE02_mohammed-bin-rashid-city",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مدينة محمد بن راشد",
+      "en": "Mohammed Bin Rashid City",
+      "slug": "mohammed-bin-rashid-city"
+    },
+    "code": {
+      "id": "AE02_mohammed-bin-rashid-city",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE02",
+        "level": 1,
+        "name": {
+          "local": "دبى",
+          "en": "Dubai",
+          "slug": "dubai"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.34",
+      "lon": "54.552"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

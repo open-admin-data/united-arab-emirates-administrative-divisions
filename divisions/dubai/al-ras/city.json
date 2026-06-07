@@ -1,0 +1,45 @@
+{
+  "id": "AE02_al-ras",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الراس",
+    "en": "Al Ras",
+    "slug": "al-ras"
+  },
+  "code": {
+    "id": "AE02_al-ras",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE02",
+    "level": 1,
+    "name": {
+      "local": "دبى",
+      "en": "Dubai",
+      "slug": "dubai"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.462",
+    "lon": "54.31"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,812 @@
+[
+  {
+    "id": "AE06_adhen",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "اذن",
+      "en": "Adhen",
+      "slug": "adhen"
+    },
+    "code": {
+      "id": "AE06_adhen",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-hamraniyah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الحمرانية",
+      "en": "Al Hamraniyah",
+      "slug": "al-hamraniyah"
+    },
+    "code": {
+      "id": "AE06_al-hamraniyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.276",
+      "lon": "54.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-jazirah-al-hamra",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الجزيرة الحمراء",
+      "en": "Al Jazirah Al Hamra",
+      "slug": "al-jazirah-al-hamra"
+    },
+    "code": {
+      "id": "AE06_al-jazirah-al-hamra",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-jeer",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الجير",
+      "en": "Al Jeer",
+      "slug": "al-jeer"
+    },
+    "code": {
+      "id": "AE06_al-jeer",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.036",
+      "lon": "56.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-qor",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "القور",
+      "en": "Al Qor",
+      "slug": "al-qor"
+    },
+    "code": {
+      "id": "AE06_al-qor",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-qusaidat",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "القسيدات",
+      "en": "Al Qusaidat",
+      "slug": "al-qusaidat"
+    },
+    "code": {
+      "id": "AE06_al-qusaidat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.421",
+      "lon": "54.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_al-rams",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الرامس",
+      "en": "Al Rams",
+      "slug": "al-rams"
+    },
+    "code": {
+      "id": "AE06_al-rams",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.462",
+      "lon": "54.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_asimah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "أعسمة",
+      "en": "Asimah",
+      "slug": "asimah"
+    },
+    "code": {
+      "id": "AE06_asimah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_digdaga",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الدقداقة",
+      "en": "Digdaga",
+      "slug": "digdaga"
+    },
+    "code": {
+      "id": "AE06_digdaga",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_ghalilah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "غليلة",
+      "en": "Ghalilah",
+      "slug": "ghalilah"
+    },
+    "code": {
+      "id": "AE06_ghalilah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.997",
+      "lon": "56.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_ghayl",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الغيل",
+      "en": "Ghayl",
+      "slug": "ghayl"
+    },
+    "code": {
+      "id": "AE06_ghayl",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_huwaylat",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الحويلات",
+      "en": "Huwaylat",
+      "slug": "huwaylat"
+    },
+    "code": {
+      "id": "AE06_huwaylat",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_khatt",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "خت",
+      "en": "Khatt",
+      "slug": "khatt"
+    },
+    "code": {
+      "id": "AE06_khatt",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.635",
+      "lon": "55.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_khor-khwair",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "خور خوير",
+      "en": "Khor Khwair",
+      "slug": "khor-khwair"
+    },
+    "code": {
+      "id": "AE06_khor-khwair",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.966",
+      "lon": "56.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_masafi",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مسافي",
+      "en": "Masafi",
+      "slug": "masafi"
+    },
+    "code": {
+      "id": "AE06_masafi",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_ras-al-khaimah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "رأس الخيمة",
+      "en": "Ras Al Khaimah",
+      "slug": "ras-al-khaimah"
+    },
+    "code": {
+      "id": "AE06_ras-al-khaimah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.774",
+      "lon": "55.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_shaam",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "شعم",
+      "en": "Sha'am",
+      "slug": "shaam"
+    },
+    "code": {
+      "id": "AE06_shaam",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "26.029",
+      "lon": "56.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE06_wadi-shah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "وادي شحة",
+      "en": "Wadi Shah",
+      "slug": "wadi-shah"
+    },
+    "code": {
+      "id": "AE06_wadi-shah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE06",
+        "level": 1,
+        "name": {
+          "local": "رأس الخيمة",
+          "en": "Ras Al Khaimah",
+          "slug": "ras-al-khaimah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

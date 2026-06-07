@@ -1,0 +1,33 @@
+{
+  "id": "AE02",
+  "level": 1,
+  "level_name": {
+    "local": "إمارة",
+    "en": "Emirate"
+  },
+  "name": {
+    "local": "دبى",
+    "en": "Dubai",
+    "slug": "dubai"
+  },
+  "code": {
+    "id": "AE02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 33
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.975",
+    "lon": "55.538"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ae/emirates/dubai/",
+    "api": "https://openadmindata.org/api/ae/"
+  }
+}

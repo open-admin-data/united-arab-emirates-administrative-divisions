@@ -1,0 +1,1387 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/ae/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/united-arab-emirates-administrative-divisions",
+  "data": [
+    {
+      "id": "AE01",
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      },
+      "code": {
+        "id": "AE01",
+        "iso": null
+      },
+      "city": [
+        {
+          "id": "AE01_abu-dhabi",
+          "name": {
+            "local": "أبوظبي",
+            "en": "Abu Dhabi",
+            "slug": "abu-dhabi"
+          },
+          "code": {
+            "id": "AE01_abu-dhabi",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_abu-al-abyad",
+          "name": {
+            "local": "أبو الأبيض",
+            "en": "Abu al Abyad",
+            "slug": "abu-al-abyad"
+          },
+          "code": {
+            "id": "AE01_abu-al-abyad",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_abu-dhabi-gate-city",
+          "name": {
+            "local": "مدينة بوابة أبوظبي",
+            "en": "Abu Dhabi Gate City",
+            "slug": "abu-dhabi-gate-city"
+          },
+          "code": {
+            "id": "AE01_abu-dhabi-gate-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-ain",
+          "name": {
+            "local": "العين",
+            "en": "Al Ain",
+            "slug": "al-ain"
+          },
+          "code": {
+            "id": "AE01_al-ain",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-ajban",
+          "name": {
+            "local": "العجبان",
+            "en": "Al Ajban",
+            "slug": "al-ajban"
+          },
+          "code": {
+            "id": "AE01_al-ajban",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-aryam",
+          "name": {
+            "local": "الاريام",
+            "en": "Al Aryam",
+            "slug": "al-aryam"
+          },
+          "code": {
+            "id": "AE01_al-aryam",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-danah",
+          "name": {
+            "local": "الدانة",
+            "en": "Al Danah",
+            "slug": "al-danah"
+          },
+          "code": {
+            "id": "AE01_al-danah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-faqa",
+          "name": {
+            "local": "الفقع",
+            "en": "Al Faqa",
+            "slug": "al-faqa"
+          },
+          "code": {
+            "id": "AE01_al-faqa",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-mirfa",
+          "name": {
+            "local": "المرفأ",
+            "en": "Al Mirfa",
+            "slug": "al-mirfa"
+          },
+          "code": {
+            "id": "AE01_al-mirfa",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-shamkhah",
+          "name": {
+            "local": "الشامخة",
+            "en": "Al Shamkhah",
+            "slug": "al-shamkhah"
+          },
+          "code": {
+            "id": "AE01_al-shamkhah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-shuwaib",
+          "name": {
+            "local": "الشويب",
+            "en": "Al Shuwaib",
+            "slug": "al-shuwaib"
+          },
+          "code": {
+            "id": "AE01_al-shuwaib",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_al-yahar",
+          "name": {
+            "local": "اليحر",
+            "en": "Al Yahar",
+            "slug": "al-yahar"
+          },
+          "code": {
+            "id": "AE01_al-yahar",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_baniyas",
+          "name": {
+            "local": "بني ياس",
+            "en": "Baniyas",
+            "slug": "baniyas"
+          },
+          "code": {
+            "id": "AE01_baniyas",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_dalma",
+          "name": {
+            "local": "دلما",
+            "en": "Dalma",
+            "slug": "dalma"
+          },
+          "code": {
+            "id": "AE01_dalma",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_ghayathi",
+          "name": {
+            "local": "غياثي",
+            "en": "Ghayathi",
+            "slug": "ghayathi"
+          },
+          "code": {
+            "id": "AE01_ghayathi",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_habshan",
+          "name": {
+            "local": "حبشان",
+            "en": "Habshan",
+            "slug": "habshan"
+          },
+          "code": {
+            "id": "AE01_habshan",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_khalifa-city",
+          "name": {
+            "local": "مدينة خليفة",
+            "en": "Khalifa City",
+            "slug": "khalifa-city"
+          },
+          "code": {
+            "id": "AE01_khalifa-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_khalifa-city-c",
+          "name": {
+            "local": "C مدينة خليفة",
+            "en": "Khalifa City C",
+            "slug": "khalifa-city-c"
+          },
+          "code": {
+            "id": "AE01_khalifa-city-c",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_liwa-oasis",
+          "name": {
+            "local": "واحة ليوا",
+            "en": "Liwa Oasis",
+            "slug": "liwa-oasis"
+          },
+          "code": {
+            "id": "AE01_liwa-oasis",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_madinat-zayed",
+          "name": {
+            "local": "مدينة زايد",
+            "en": "Madinat Zayed",
+            "slug": "madinat-zayed"
+          },
+          "code": {
+            "id": "AE01_madinat-zayed",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_marawah",
+          "name": {
+            "local": "مروح",
+            "en": "Marawah",
+            "slug": "marawah"
+          },
+          "code": {
+            "id": "AE01_marawah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_masdar-city",
+          "name": {
+            "local": "مدينة مصدر",
+            "en": "Masdar City",
+            "slug": "masdar-city"
+          },
+          "code": {
+            "id": "AE01_masdar-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_mohammed-bin-zayed-city",
+          "name": {
+            "local": "مدينة محمد بن زايد",
+            "en": "Mohammed Bin Zayed City",
+            "slug": "mohammed-bin-zayed-city"
+          },
+          "code": {
+            "id": "AE01_mohammed-bin-zayed-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_mussaffah",
+          "name": {
+            "local": "مصفح",
+            "en": "Mussaffah",
+            "slug": "mussaffah"
+          },
+          "code": {
+            "id": "AE01_mussaffah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_nahil",
+          "name": {
+            "local": "نهيل",
+            "en": "Nahil",
+            "slug": "nahil"
+          },
+          "code": {
+            "id": "AE01_nahil",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_ruwais",
+          "name": {
+            "local": "الرويس",
+            "en": "Ruwais",
+            "slug": "ruwais"
+          },
+          "code": {
+            "id": "AE01_ruwais",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_shakhbout-city",
+          "name": {
+            "local": "مدينة شخبوط",
+            "en": "Shakhbout City",
+            "slug": "shakhbout-city"
+          },
+          "code": {
+            "id": "AE01_shakhbout-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_sila",
+          "name": {
+            "local": "السلع",
+            "en": "Sila",
+            "slug": "sila"
+          },
+          "code": {
+            "id": "AE01_sila",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE01_sweihan",
+          "name": {
+            "local": "سويحان",
+            "en": "Sweihan",
+            "slug": "sweihan"
+          },
+          "code": {
+            "id": "AE01_sweihan",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "AE02",
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      },
+      "code": {
+        "id": "AE02",
+        "iso": null
+      },
+      "city": [
+        {
+          "id": "AE02_al-awir",
+          "name": {
+            "local": "العوير",
+            "en": "Al Awir",
+            "slug": "al-awir"
+          },
+          "code": {
+            "id": "AE02_al-awir",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_al-khawaneej",
+          "name": {
+            "local": "الخوانيج",
+            "en": "Al Khawaneej",
+            "slug": "al-khawaneej"
+          },
+          "code": {
+            "id": "AE02_al-khawaneej",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_al-lisaili",
+          "name": {
+            "local": "الليسيلي",
+            "en": "Al Lisaili",
+            "slug": "al-lisaili"
+          },
+          "code": {
+            "id": "AE02_al-lisaili",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_al-quoz",
+          "name": {
+            "local": "القوز",
+            "en": "Al Quoz",
+            "slug": "al-quoz"
+          },
+          "code": {
+            "id": "AE02_al-quoz",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_al-ras",
+          "name": {
+            "local": "الراس",
+            "en": "Al Ras",
+            "slug": "al-ras"
+          },
+          "code": {
+            "id": "AE02_al-ras",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_al-ruwayyah",
+          "name": {
+            "local": "الروية",
+            "en": "Al Ruwayyah",
+            "slug": "al-ruwayyah"
+          },
+          "code": {
+            "id": "AE02_al-ruwayyah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_al-shindagha",
+          "name": {
+            "local": "الشندغة",
+            "en": "Al Shindagha",
+            "slug": "al-shindagha"
+          },
+          "code": {
+            "id": "AE02_al-shindagha",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_city-of-arabia",
+          "name": {
+            "local": "مدينة العرب",
+            "en": "City of Arabia",
+            "slug": "city-of-arabia"
+          },
+          "code": {
+            "id": "AE02_city-of-arabia",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_citywalk",
+          "name": {
+            "local": "سيتي ووك",
+            "en": "Citywalk",
+            "slug": "citywalk"
+          },
+          "code": {
+            "id": "AE02_citywalk",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_deira",
+          "name": {
+            "local": "ديرة",
+            "en": "Deira",
+            "slug": "deira"
+          },
+          "code": {
+            "id": "AE02_deira",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dragon-city",
+          "name": {
+            "local": "مدينة التنين",
+            "en": "Dragon City",
+            "slug": "dragon-city"
+          },
+          "code": {
+            "id": "AE02_dragon-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai",
+          "name": {
+            "local": "دبي",
+            "en": "Dubai",
+            "slug": "dubai"
+          },
+          "code": {
+            "id": "AE02_dubai",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-festival-city",
+          "name": {
+            "local": "دبي فستيفال سيتي",
+            "en": "Dubai Festival City",
+            "slug": "dubai-festival-city"
+          },
+          "code": {
+            "id": "AE02_dubai-festival-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-golf-city",
+          "name": {
+            "local": "مدينة دبي للجولف",
+            "en": "Dubai Golf City",
+            "slug": "dubai-golf-city"
+          },
+          "code": {
+            "id": "AE02_dubai-golf-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-healthcare-city",
+          "name": {
+            "local": "مدينة دبي الطبية",
+            "en": "Dubai Healthcare City",
+            "slug": "dubai-healthcare-city"
+          },
+          "code": {
+            "id": "AE02_dubai-healthcare-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-industrial-city",
+          "name": {
+            "local": "مدينة دبي الصناعية",
+            "en": "Dubai Industrial City",
+            "slug": "dubai-industrial-city"
+          },
+          "code": {
+            "id": "AE02_dubai-industrial-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-internet-city",
+          "name": {
+            "local": "مدينة دبي للإنترنت",
+            "en": "Dubai Internet City",
+            "slug": "dubai-internet-city"
+          },
+          "code": {
+            "id": "AE02_dubai-internet-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-media-city",
+          "name": {
+            "local": "مدينة دبي للإعلام",
+            "en": "Dubai Media City",
+            "slug": "dubai-media-city"
+          },
+          "code": {
+            "id": "AE02_dubai-media-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-production-city",
+          "name": {
+            "local": "مدينة دبي للإنتاج",
+            "en": "Dubai Production City",
+            "slug": "dubai-production-city"
+          },
+          "code": {
+            "id": "AE02_dubai-production-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-sports-city",
+          "name": {
+            "local": "مدينة دبي الرياضية",
+            "en": "Dubai Sports City",
+            "slug": "dubai-sports-city"
+          },
+          "code": {
+            "id": "AE02_dubai-sports-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-studio-city",
+          "name": {
+            "local": "مدينة دبي للاستوديوهات",
+            "en": "Dubai Studio City",
+            "slug": "dubai-studio-city"
+          },
+          "code": {
+            "id": "AE02_dubai-studio-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_dubai-sustainable-city",
+          "name": {
+            "local": "مدينة دبي المستدامة",
+            "en": "Dubai Sustainable City",
+            "slug": "dubai-sustainable-city"
+          },
+          "code": {
+            "id": "AE02_dubai-sustainable-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_expo-2020",
+          "name": {
+            "local": "إكسبو 2020",
+            "en": "Expo 2020",
+            "slug": "expo-2020"
+          },
+          "code": {
+            "id": "AE02_expo-2020",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_global-village",
+          "name": {
+            "local": "القرية العالمية",
+            "en": "Global Village",
+            "slug": "global-village"
+          },
+          "code": {
+            "id": "AE02_global-village",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_hatta",
+          "name": {
+            "local": "حتا",
+            "en": "Hatta",
+            "slug": "hatta"
+          },
+          "code": {
+            "id": "AE02_hatta",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_international-city",
+          "name": {
+            "local": "المدينة العالمية",
+            "en": "International City",
+            "slug": "international-city"
+          },
+          "code": {
+            "id": "AE02_international-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_jaddaf",
+          "name": {
+            "local": "الجداف",
+            "en": "Jaddaf",
+            "slug": "jaddaf"
+          },
+          "code": {
+            "id": "AE02_jaddaf",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_jebel-ali",
+          "name": {
+            "local": "جبل علي",
+            "en": "Jebel Ali",
+            "slug": "jebel-ali"
+          },
+          "code": {
+            "id": "AE02_jebel-ali",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_jumeirah-city",
+          "name": {
+            "local": "مدينة جميرا",
+            "en": "Jumeirah City",
+            "slug": "jumeirah-city"
+          },
+          "code": {
+            "id": "AE02_jumeirah-city",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_lahbab",
+          "name": {
+            "local": "لهباب",
+            "en": "Lahbab",
+            "slug": "lahbab"
+          },
+          "code": {
+            "id": "AE02_lahbab",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_meaisem",
+          "name": {
+            "local": "معيصم",
+            "en": "Me'aisem",
+            "slug": "meaisem"
+          },
+          "code": {
+            "id": "AE02_meaisem",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_mirdiff",
+          "name": {
+            "local": "مردف",
+            "en": "Mirdiff",
+            "slug": "mirdiff"
+          },
+          "code": {
+            "id": "AE02_mirdiff",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE02_mohammed-bin-rashid-city",
+          "name": {
+            "local": "مدينة محمد بن راشد",
+            "en": "Mohammed Bin Rashid City",
+            "slug": "mohammed-bin-rashid-city"
+          },
+          "code": {
+            "id": "AE02_mohammed-bin-rashid-city",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "AE03",
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      },
+      "code": {
+        "id": "AE03",
+        "iso": null
+      },
+      "city": [
+        {
+          "id": "AE03_al-bataeh",
+          "name": {
+            "local": "البطائح",
+            "en": "Al Bataeh",
+            "slug": "al-bataeh"
+          },
+          "code": {
+            "id": "AE03_al-bataeh",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_al-hamriyah",
+          "name": {
+            "local": "الحمرية",
+            "en": "Al Hamriyah",
+            "slug": "al-hamriyah"
+          },
+          "code": {
+            "id": "AE03_al-hamriyah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_al-madam",
+          "name": {
+            "local": "المدام",
+            "en": "Al Madam",
+            "slug": "al-madam"
+          },
+          "code": {
+            "id": "AE03_al-madam",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_dhaid",
+          "name": {
+            "local": "الذيد",
+            "en": "Dhaid",
+            "slug": "dhaid"
+          },
+          "code": {
+            "id": "AE03_dhaid",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_dibba-al-hisn",
+          "name": {
+            "local": "دبا الحصن",
+            "en": "Dibba Al-Hisn",
+            "slug": "dibba-al-hisn"
+          },
+          "code": {
+            "id": "AE03_dibba-al-hisn",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_kalba",
+          "name": {
+            "local": "كلباء",
+            "en": "Kalba",
+            "slug": "kalba"
+          },
+          "code": {
+            "id": "AE03_kalba",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_khor-fakkan",
+          "name": {
+            "local": "خورفكان",
+            "en": "Khor Fakkan",
+            "slug": "khor-fakkan"
+          },
+          "code": {
+            "id": "AE03_khor-fakkan",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_mleiha",
+          "name": {
+            "local": "مليحة",
+            "en": "Mleiha",
+            "slug": "mleiha"
+          },
+          "code": {
+            "id": "AE03_mleiha",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_sharjah",
+          "name": {
+            "local": "الشارقة",
+            "en": "Sharjah",
+            "slug": "sharjah"
+          },
+          "code": {
+            "id": "AE03_sharjah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE03_zubarah",
+          "name": {
+            "local": "الزبارة",
+            "en": "Zubarah",
+            "slug": "zubarah"
+          },
+          "code": {
+            "id": "AE03_zubarah",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "AE04",
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      },
+      "code": {
+        "id": "AE04",
+        "iso": null
+      },
+      "city": [
+        {
+          "id": "AE04_ajman",
+          "name": {
+            "local": "عجمان",
+            "en": "Ajman",
+            "slug": "ajman"
+          },
+          "code": {
+            "id": "AE04_ajman",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE04_al-manama",
+          "name": {
+            "local": "المنامة",
+            "en": "Al Manama",
+            "slug": "al-manama"
+          },
+          "code": {
+            "id": "AE04_al-manama",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE04_masfut",
+          "name": {
+            "local": "مصفوت",
+            "en": "Masfut",
+            "slug": "masfut"
+          },
+          "code": {
+            "id": "AE04_masfut",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "AE05",
+      "name": {
+        "local": "أم القيوين",
+        "en": "Umm Al Quwain",
+        "slug": "umm-al-quwain"
+      },
+      "code": {
+        "id": "AE05",
+        "iso": null
+      },
+      "city": [
+        {
+          "id": "AE05_al-rafaah",
+          "name": {
+            "local": "الراعفة",
+            "en": "Al Rafaah",
+            "slug": "al-rafaah"
+          },
+          "code": {
+            "id": "AE05_al-rafaah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE05_al-rashidya",
+          "name": {
+            "local": "الراشدية",
+            "en": "Al Rashidya",
+            "slug": "al-rashidya"
+          },
+          "code": {
+            "id": "AE05_al-rashidya",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE05_al-salamah",
+          "name": {
+            "local": "السلمة",
+            "en": "Al Salamah",
+            "slug": "al-salamah"
+          },
+          "code": {
+            "id": "AE05_al-salamah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE05_falaj-al-mualla",
+          "name": {
+            "local": "فلج المعلا",
+            "en": "Falaj Al Mualla",
+            "slug": "falaj-al-mualla"
+          },
+          "code": {
+            "id": "AE05_falaj-al-mualla",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE05_umm-al-quwain",
+          "name": {
+            "local": "أم القيوين",
+            "en": "Umm Al Quwain",
+            "slug": "umm-al-quwain"
+          },
+          "code": {
+            "id": "AE05_umm-al-quwain",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "AE06",
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      },
+      "code": {
+        "id": "AE06",
+        "iso": null
+      },
+      "city": [
+        {
+          "id": "AE06_adhen",
+          "name": {
+            "local": "اذن",
+            "en": "Adhen",
+            "slug": "adhen"
+          },
+          "code": {
+            "id": "AE06_adhen",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_al-hamraniyah",
+          "name": {
+            "local": "الحمرانية",
+            "en": "Al Hamraniyah",
+            "slug": "al-hamraniyah"
+          },
+          "code": {
+            "id": "AE06_al-hamraniyah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_al-jazirah-al-hamra",
+          "name": {
+            "local": "الجزيرة الحمراء",
+            "en": "Al Jazirah Al Hamra",
+            "slug": "al-jazirah-al-hamra"
+          },
+          "code": {
+            "id": "AE06_al-jazirah-al-hamra",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_al-jeer",
+          "name": {
+            "local": "الجير",
+            "en": "Al Jeer",
+            "slug": "al-jeer"
+          },
+          "code": {
+            "id": "AE06_al-jeer",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_al-qor",
+          "name": {
+            "local": "القور",
+            "en": "Al Qor",
+            "slug": "al-qor"
+          },
+          "code": {
+            "id": "AE06_al-qor",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_al-qusaidat",
+          "name": {
+            "local": "القسيدات",
+            "en": "Al Qusaidat",
+            "slug": "al-qusaidat"
+          },
+          "code": {
+            "id": "AE06_al-qusaidat",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_al-rams",
+          "name": {
+            "local": "الرامس",
+            "en": "Al Rams",
+            "slug": "al-rams"
+          },
+          "code": {
+            "id": "AE06_al-rams",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_asimah",
+          "name": {
+            "local": "أعسمة",
+            "en": "Asimah",
+            "slug": "asimah"
+          },
+          "code": {
+            "id": "AE06_asimah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_digdaga",
+          "name": {
+            "local": "الدقداقة",
+            "en": "Digdaga",
+            "slug": "digdaga"
+          },
+          "code": {
+            "id": "AE06_digdaga",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_ghalilah",
+          "name": {
+            "local": "غليلة",
+            "en": "Ghalilah",
+            "slug": "ghalilah"
+          },
+          "code": {
+            "id": "AE06_ghalilah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_ghayl",
+          "name": {
+            "local": "الغيل",
+            "en": "Ghayl",
+            "slug": "ghayl"
+          },
+          "code": {
+            "id": "AE06_ghayl",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_huwaylat",
+          "name": {
+            "local": "الحويلات",
+            "en": "Huwaylat",
+            "slug": "huwaylat"
+          },
+          "code": {
+            "id": "AE06_huwaylat",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_khatt",
+          "name": {
+            "local": "خت",
+            "en": "Khatt",
+            "slug": "khatt"
+          },
+          "code": {
+            "id": "AE06_khatt",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_khor-khwair",
+          "name": {
+            "local": "خور خوير",
+            "en": "Khor Khwair",
+            "slug": "khor-khwair"
+          },
+          "code": {
+            "id": "AE06_khor-khwair",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_masafi",
+          "name": {
+            "local": "مسافي",
+            "en": "Masafi",
+            "slug": "masafi"
+          },
+          "code": {
+            "id": "AE06_masafi",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_ras-al-khaimah",
+          "name": {
+            "local": "رأس الخيمة",
+            "en": "Ras Al Khaimah",
+            "slug": "ras-al-khaimah"
+          },
+          "code": {
+            "id": "AE06_ras-al-khaimah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_shaam",
+          "name": {
+            "local": "شعم",
+            "en": "Sha'am",
+            "slug": "shaam"
+          },
+          "code": {
+            "id": "AE06_shaam",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE06_wadi-shah",
+          "name": {
+            "local": "وادي شحة",
+            "en": "Wadi Shah",
+            "slug": "wadi-shah"
+          },
+          "code": {
+            "id": "AE06_wadi-shah",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "AE07",
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      },
+      "code": {
+        "id": "AE07",
+        "iso": null
+      },
+      "city": [
+        {
+          "id": "AE07_al-badiyah",
+          "name": {
+            "local": "البدية",
+            "en": "Al Badiyah",
+            "slug": "al-badiyah"
+          },
+          "code": {
+            "id": "AE07_al-badiyah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE07_al-bithnah",
+          "name": {
+            "local": "البثنة",
+            "en": "Al Bithnah",
+            "slug": "al-bithnah"
+          },
+          "code": {
+            "id": "AE07_al-bithnah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE07_al-halah",
+          "name": {
+            "local": "الحلاه",
+            "en": "Al Halah",
+            "slug": "al-halah"
+          },
+          "code": {
+            "id": "AE07_al-halah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE07_dadna",
+          "name": {
+            "local": "ضدنا",
+            "en": "Dadna",
+            "slug": "dadna"
+          },
+          "code": {
+            "id": "AE07_dadna",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE07_dibba-al-fujairah",
+          "name": {
+            "local": "دبا الفجيرة",
+            "en": "Dibba Al Fujairah",
+            "slug": "dibba-al-fujairah"
+          },
+          "code": {
+            "id": "AE07_dibba-al-fujairah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE07_fujairah",
+          "name": {
+            "local": "الفجيرة",
+            "en": "Fujairah",
+            "slug": "fujairah"
+          },
+          "code": {
+            "id": "AE07_fujairah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE07_mirbah",
+          "name": {
+            "local": "مربح",
+            "en": "Mirbah",
+            "slug": "mirbah"
+          },
+          "code": {
+            "id": "AE07_mirbah",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE07_qidfa",
+          "name": {
+            "local": "قدفع",
+            "en": "Qidfa",
+            "slug": "qidfa"
+          },
+          "code": {
+            "id": "AE07_qidfa",
+            "iso": null
+          }
+        },
+        {
+          "id": "AE07_wadi-ghub",
+          "name": {
+            "local": "وادي الغب",
+            "en": "Wadi Ghub",
+            "slug": "wadi-ghub"
+          },
+          "code": {
+            "id": "AE07_wadi-ghub",
+            "iso": null
+          }
+        }
+      ]
+    }
+  ]
+}

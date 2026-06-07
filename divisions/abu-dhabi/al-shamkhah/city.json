@@ -1,0 +1,45 @@
+{
+  "id": "AE01_al-shamkhah",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الشامخة",
+    "en": "Al Shamkhah",
+    "slug": "al-shamkhah"
+  },
+  "code": {
+    "id": "AE01_al-shamkhah",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE01",
+    "level": 1,
+    "name": {
+      "local": "أبوظبى",
+      "en": "Abu Dhabi",
+      "slug": "abu-dhabi"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.378",
+    "lon": "54.704"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "AE06_ras-al-khaimah",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "رأس الخيمة",
+    "en": "Ras Al Khaimah",
+    "slug": "ras-al-khaimah"
+  },
+  "code": {
+    "id": "AE06_ras-al-khaimah",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE06",
+    "level": 1,
+    "name": {
+      "local": "رأس الخيمة",
+      "en": "Ras Al Khaimah",
+      "slug": "ras-al-khaimah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.774",
+    "lon": "55.938"
+  },
+  "metadata": {},
+  "source": {}
+}

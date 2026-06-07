@@ -1,0 +1,54 @@
+# Fujairah — United Arab Emirates Administrative Divisions
+
+> 9 citys
+> Code: AE07
+> Coordinates: 25.264, 56.178
+> Last updated: 2026-06-07. License: CC-BY-4.0.
+
+## Citys
+
+### البدية (Al Badiyah)
+
+Code: AE07_al-badiyah, Coordinates: 25.438, 56.343
+
+
+### البثنة (Al Bithnah)
+
+Code: AE07_al-bithnah, Coordinates: 24.187, 54.492
+
+
+### الحلاه (Al Halah)
+
+Code: AE07_al-halah, Coordinates: 24.276, 54.787
+
+
+### ضدنا (Dadna)
+
+Code: AE07_dadna, Coordinates: 25.523, 56.358
+
+
+### دبا الفجيرة (Dibba Al Fujairah)
+
+Code: AE07_dibba-al-fujairah, Coordinates: 25.602, 56.307
+
+
+### الفجيرة (Fujairah)
+
+Code: AE07_fujairah, Coordinates: 25.124, 56.336
+
+
+### مربح (Mirbah)
+
+Code: AE07_mirbah, Coordinates: 25.276, 56.361
+
+
+### قدفع (Qidfa)
+
+Code: AE07_qidfa, Coordinates: 25.264, 56.178
+
+
+### وادي الغب (Wadi Ghub)
+
+Code: AE07_wadi-ghub, Coordinates: 25.264, 56.178
+
+

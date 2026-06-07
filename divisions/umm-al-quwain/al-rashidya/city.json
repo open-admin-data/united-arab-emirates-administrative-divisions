@@ -1,0 +1,45 @@
+{
+  "id": "AE05_al-rashidya",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الراشدية",
+    "en": "Al Rashidya",
+    "slug": "al-rashidya"
+  },
+  "code": {
+    "id": "AE05_al-rashidya",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE05",
+    "level": 1,
+    "name": {
+      "local": "أم القيوين",
+      "en": "Umm Al Quwain",
+      "slug": "umm-al-quwain"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE05",
+      "level": 1,
+      "name": {
+        "local": "أم القيوين",
+        "en": "Umm Al Quwain",
+        "slug": "umm-al-quwain"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.462",
+    "lon": "54.31"
+  },
+  "metadata": {},
+  "source": {}
+}

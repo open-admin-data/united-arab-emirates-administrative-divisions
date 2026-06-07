@@ -1,0 +1,174 @@
+# Dubai — United Arab Emirates Administrative Divisions
+
+> 33 citys
+> Code: AE02
+> Coordinates: 24.975, 55.538
+> Last updated: 2026-06-07. License: CC-BY-4.0.
+
+## Citys
+
+### العوير (Al Awir)
+
+Code: AE02_al-awir, Coordinates: 24.975, 55.538
+
+
+### الخوانيج (Al Khawaneej)
+
+Code: AE02_al-khawaneej, Coordinates: 24.469, 54.349
+
+
+### الليسيلي (Al Lisaili)
+
+Code: AE02_al-lisaili, Coordinates: 24.975, 55.538
+
+
+### القوز (Al Quoz)
+
+Code: AE02_al-quoz, Coordinates: 24.421, 54.397
+
+
+### الراس (Al Ras)
+
+Code: AE02_al-ras, Coordinates: 24.462, 54.31
+
+
+### الروية (Al Ruwayyah)
+
+Code: AE02_al-ruwayyah, Coordinates: 24.136, 52.828
+
+
+### الشندغة (Al Shindagha)
+
+Code: AE02_al-shindagha, Coordinates: 24.378, 54.704
+
+
+### مدينة العرب (City of Arabia)
+
+Code: AE02_city-of-arabia, Coordinates: 24.975, 55.538
+
+
+### سيتي ووك (Citywalk)
+
+Code: AE02_citywalk, Coordinates: 24.975, 55.538
+
+
+### ديرة (Deira)
+
+Code: AE02_deira, Coordinates: 24.975, 55.538
+
+
+### مدينة التنين (Dragon City)
+
+Code: AE02_dragon-city, Coordinates: 24.975, 55.538
+
+
+### دبي (Dubai)
+
+Code: AE02_dubai, Coordinates: 25.265, 55.292
+
+
+### دبي فستيفال سيتي (Dubai Festival City)
+
+Code: AE02_dubai-festival-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي للجولف (Dubai Golf City)
+
+Code: AE02_dubai-golf-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي الطبية (Dubai Healthcare City)
+
+Code: AE02_dubai-healthcare-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي الصناعية (Dubai Industrial City)
+
+Code: AE02_dubai-industrial-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي للإنترنت (Dubai Internet City)
+
+Code: AE02_dubai-internet-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي للإعلام (Dubai Media City)
+
+Code: AE02_dubai-media-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي للإنتاج (Dubai Production City)
+
+Code: AE02_dubai-production-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي الرياضية (Dubai Sports City)
+
+Code: AE02_dubai-sports-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي للاستوديوهات (Dubai Studio City)
+
+Code: AE02_dubai-studio-city, Coordinates: 25.265, 55.292
+
+
+### مدينة دبي المستدامة (Dubai Sustainable City)
+
+Code: AE02_dubai-sustainable-city, Coordinates: 25.265, 55.292
+
+
+### إكسبو 2020 (Expo 2020)
+
+Code: AE02_expo-2020, Coordinates: 24.975, 55.538
+
+
+### القرية العالمية (Global Village)
+
+Code: AE02_global-village, Coordinates: 24.975, 55.538
+
+
+### حتا (Hatta)
+
+Code: AE02_hatta, Coordinates: 24.798, 56.121
+
+
+### المدينة العالمية (International City)
+
+Code: AE02_international-city, Coordinates: 24.975, 55.538
+
+
+### الجداف (Jaddaf)
+
+Code: AE02_jaddaf, Coordinates: 24.975, 55.538
+
+
+### جبل علي (Jebel Ali)
+
+Code: AE02_jebel-ali, Coordinates: 24.975, 55.538
+
+
+### مدينة جميرا (Jumeirah City)
+
+Code: AE02_jumeirah-city, Coordinates: 24.975, 55.538
+
+
+### لهباب (Lahbab)
+
+Code: AE02_lahbab, Coordinates: 24.975, 55.538
+
+
+### معيصم (Me&#39;aisem)
+
+Code: AE02_meaisem, Coordinates: 24.975, 55.538
+
+
+### مردف (Mirdiff)
+
+Code: AE02_mirdiff, Coordinates: 24.975, 55.538
+
+
+### مدينة محمد بن راشد (Mohammed Bin Rashid City)
+
+Code: AE02_mohammed-bin-rashid-city, Coordinates: 24.34, 54.552
+
+

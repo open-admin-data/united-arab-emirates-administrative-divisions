@@ -1,0 +1,45 @@
+{
+  "id": "AE03_sharjah",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الشارقة",
+    "en": "Sharjah",
+    "slug": "sharjah"
+  },
+  "code": {
+    "id": "AE03_sharjah",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE03",
+    "level": 1,
+    "name": {
+      "local": "الشارقة",
+      "en": "Sharjah",
+      "slug": "sharjah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.346",
+    "lon": "55.421"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "AE06_al-rams",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الرامس",
+    "en": "Al Rams",
+    "slug": "al-rams"
+  },
+  "code": {
+    "id": "AE06_al-rams",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE06",
+    "level": 1,
+    "name": {
+      "local": "رأس الخيمة",
+      "en": "Ras Al Khaimah",
+      "slug": "ras-al-khaimah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE06",
+      "level": 1,
+      "name": {
+        "local": "رأس الخيمة",
+        "en": "Ras Al Khaimah",
+        "slug": "ras-al-khaimah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.462",
+    "lon": "54.31"
+  },
+  "metadata": {},
+  "source": {}
+}

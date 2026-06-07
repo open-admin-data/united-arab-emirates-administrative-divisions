@@ -1,0 +1,452 @@
+[
+  {
+    "id": "AE03_al-bataeh",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "البطائح",
+      "en": "Al Bataeh",
+      "slug": "al-bataeh"
+    },
+    "code": {
+      "id": "AE03_al-bataeh",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.438",
+      "lon": "56.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_al-hamriyah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الحمرية",
+      "en": "Al Hamriyah",
+      "slug": "al-hamriyah"
+    },
+    "code": {
+      "id": "AE03_al-hamriyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.276",
+      "lon": "54.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_al-madam",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "المدام",
+      "en": "Al Madam",
+      "slug": "al-madam"
+    },
+    "code": {
+      "id": "AE03_al-madam",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.912",
+      "lon": "55.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_dhaid",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الذيد",
+      "en": "Dhaid",
+      "slug": "dhaid"
+    },
+    "code": {
+      "id": "AE03_dhaid",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.329",
+      "lon": "55.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_dibba-al-hisn",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دبا الحصن",
+      "en": "Dibba Al-Hisn",
+      "slug": "dibba-al-hisn"
+    },
+    "code": {
+      "id": "AE03_dibba-al-hisn",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.602",
+      "lon": "56.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_kalba",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "كلباء",
+      "en": "Kalba",
+      "slug": "kalba"
+    },
+    "code": {
+      "id": "AE03_kalba",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.051",
+      "lon": "56.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_khor-fakkan",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "خورفكان",
+      "en": "Khor Fakkan",
+      "slug": "khor-fakkan"
+    },
+    "code": {
+      "id": "AE03_khor-fakkan",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.349",
+      "lon": "56.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_mleiha",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مليحة",
+      "en": "Mleiha",
+      "slug": "mleiha"
+    },
+    "code": {
+      "id": "AE03_mleiha",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.329",
+      "lon": "55.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_sharjah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الشارقة",
+      "en": "Sharjah",
+      "slug": "sharjah"
+    },
+    "code": {
+      "id": "AE03_sharjah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.346",
+      "lon": "55.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE03_zubarah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الزبارة",
+      "en": "Zubarah",
+      "slug": "zubarah"
+    },
+    "code": {
+      "id": "AE03_zubarah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE03",
+        "level": 1,
+        "name": {
+          "local": "الشارقة",
+          "en": "Sharjah",
+          "slug": "sharjah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.329",
+      "lon": "55.289"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

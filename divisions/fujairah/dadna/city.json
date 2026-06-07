@@ -1,0 +1,45 @@
+{
+  "id": "AE07_dadna",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "ضدنا",
+    "en": "Dadna",
+    "slug": "dadna"
+  },
+  "code": {
+    "id": "AE07_dadna",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE07",
+    "level": 1,
+    "name": {
+      "local": "الفجيرة",
+      "en": "Fujairah",
+      "slug": "fujairah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.523",
+    "lon": "56.358"
+  },
+  "metadata": {},
+  "source": {}
+}

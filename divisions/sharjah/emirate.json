@@ -1,0 +1,33 @@
+{
+  "id": "AE03",
+  "level": 1,
+  "level_name": {
+    "local": "إمارة",
+    "en": "Emirate"
+  },
+  "name": {
+    "local": "الشارقة",
+    "en": "Sharjah",
+    "slug": "sharjah"
+  },
+  "code": {
+    "id": "AE03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.329",
+    "lon": "55.289"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ae/emirates/sharjah/",
+    "api": "https://openadmindata.org/api/ae/"
+  }
+}

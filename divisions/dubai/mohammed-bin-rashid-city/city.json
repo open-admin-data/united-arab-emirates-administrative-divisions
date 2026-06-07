@@ -1,0 +1,45 @@
+{
+  "id": "AE02_mohammed-bin-rashid-city",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "مدينة محمد بن راشد",
+    "en": "Mohammed Bin Rashid City",
+    "slug": "mohammed-bin-rashid-city"
+  },
+  "code": {
+    "id": "AE02_mohammed-bin-rashid-city",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE02",
+    "level": 1,
+    "name": {
+      "local": "دبى",
+      "en": "Dubai",
+      "slug": "dubai"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.34",
+    "lon": "54.552"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,33 @@
+{
+  "id": "AE04",
+  "level": 1,
+  "level_name": {
+    "local": "إمارة",
+    "en": "Emirate"
+  },
+  "name": {
+    "local": "عجمان",
+    "en": "Ajman",
+    "slug": "ajman"
+  },
+  "code": {
+    "id": "AE04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 3
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.097",
+    "lon": "55.769"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ae/emirates/ajman/",
+    "api": "https://openadmindata.org/api/ae/"
+  }
+}

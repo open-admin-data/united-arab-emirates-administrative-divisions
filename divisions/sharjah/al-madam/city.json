@@ -1,0 +1,45 @@
+{
+  "id": "AE03_al-madam",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "المدام",
+    "en": "Al Madam",
+    "slug": "al-madam"
+  },
+  "code": {
+    "id": "AE03_al-madam",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE03",
+    "level": 1,
+    "name": {
+      "local": "الشارقة",
+      "en": "Sharjah",
+      "slug": "sharjah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE03",
+      "level": 1,
+      "name": {
+        "local": "الشارقة",
+        "en": "Sharjah",
+        "slug": "sharjah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.912",
+    "lon": "55.776"
+  },
+  "metadata": {},
+  "source": {}
+}

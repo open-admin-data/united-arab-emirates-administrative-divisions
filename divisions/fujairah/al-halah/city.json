@@ -1,0 +1,45 @@
+{
+  "id": "AE07_al-halah",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الحلاه",
+    "en": "Al Halah",
+    "slug": "al-halah"
+  },
+  "code": {
+    "id": "AE07_al-halah",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE07",
+    "level": 1,
+    "name": {
+      "local": "الفجيرة",
+      "en": "Fujairah",
+      "slug": "fujairah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.276",
+    "lon": "54.787"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "AE07_dibba-al-fujairah",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "دبا الفجيرة",
+    "en": "Dibba Al Fujairah",
+    "slug": "dibba-al-fujairah"
+  },
+  "code": {
+    "id": "AE07_dibba-al-fujairah",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE07",
+    "level": 1,
+    "name": {
+      "local": "الفجيرة",
+      "en": "Fujairah",
+      "slug": "fujairah"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.602",
+    "lon": "56.307"
+  },
+  "metadata": {},
+  "source": {}
+}

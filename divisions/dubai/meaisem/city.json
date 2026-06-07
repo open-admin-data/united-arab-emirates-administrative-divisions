@@ -1,0 +1,45 @@
+{
+  "id": "AE02_meaisem",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "معيصم",
+    "en": "Me'aisem",
+    "slug": "meaisem"
+  },
+  "code": {
+    "id": "AE02_meaisem",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE02",
+    "level": 1,
+    "name": {
+      "local": "دبى",
+      "en": "Dubai",
+      "slug": "dubai"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.975",
+    "lon": "55.538"
+  },
+  "metadata": {},
+  "source": {}
+}

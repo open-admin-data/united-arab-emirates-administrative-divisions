@@ -1,0 +1,45 @@
+{
+  "id": "AE01_al-ajban",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "العجبان",
+    "en": "Al Ajban",
+    "slug": "al-ajban"
+  },
+  "code": {
+    "id": "AE01_al-ajban",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE01",
+    "level": 1,
+    "name": {
+      "local": "أبوظبى",
+      "en": "Abu Dhabi",
+      "slug": "abu-dhabi"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE01",
+      "level": 1,
+      "name": {
+        "local": "أبوظبى",
+        "en": "Abu Dhabi",
+        "slug": "abu-dhabi"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "23.896",
+    "lon": "53.774"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "AE02_al-shindagha",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "الشندغة",
+    "en": "Al Shindagha",
+    "slug": "al-shindagha"
+  },
+  "code": {
+    "id": "AE02_al-shindagha",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE02",
+    "level": 1,
+    "name": {
+      "local": "دبى",
+      "en": "Dubai",
+      "slug": "dubai"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.378",
+    "lon": "54.704"
+  },
+  "metadata": {},
+  "source": {}
+}

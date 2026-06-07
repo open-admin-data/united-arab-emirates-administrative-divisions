@@ -1,0 +1,24 @@
+# Ajman — United Arab Emirates Administrative Divisions
+
+> 3 citys
+> Code: AE04
+> Coordinates: 25.097, 55.769
+> Last updated: 2026-06-07. License: CC-BY-4.0.
+
+## Citys
+
+### عجمان (Ajman)
+
+Code: AE04_ajman, Coordinates: 25.394, 55.445
+
+
+### المنامة (Al Manama)
+
+Code: AE04_al-manama, Coordinates: 24.912, 55.776
+
+
+### مصفوت (Masfut)
+
+Code: AE04_masfut, Coordinates: 24.815, 56.097
+
+

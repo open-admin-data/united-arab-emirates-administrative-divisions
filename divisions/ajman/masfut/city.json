@@ -1,0 +1,45 @@
+{
+  "id": "AE04_masfut",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "مصفوت",
+    "en": "Masfut",
+    "slug": "masfut"
+  },
+  "code": {
+    "id": "AE04_masfut",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE04",
+    "level": 1,
+    "name": {
+      "local": "عجمان",
+      "en": "Ajman",
+      "slug": "ajman"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE04",
+      "level": 1,
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.815",
+    "lon": "56.097"
+  },
+  "metadata": {},
+  "source": {}
+}

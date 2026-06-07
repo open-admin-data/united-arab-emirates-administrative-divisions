@@ -1,0 +1,137 @@
+[
+  {
+    "id": "AE04_ajman",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "عجمان",
+      "en": "Ajman",
+      "slug": "ajman"
+    },
+    "code": {
+      "id": "AE04_ajman",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE04",
+      "level": 1,
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE04",
+        "level": 1,
+        "name": {
+          "local": "عجمان",
+          "en": "Ajman",
+          "slug": "ajman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.394",
+      "lon": "55.445"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE04_al-manama",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "المنامة",
+      "en": "Al Manama",
+      "slug": "al-manama"
+    },
+    "code": {
+      "id": "AE04_al-manama",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE04",
+      "level": 1,
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE04",
+        "level": 1,
+        "name": {
+          "local": "عجمان",
+          "en": "Ajman",
+          "slug": "ajman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.912",
+      "lon": "55.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE04_masfut",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مصفوت",
+      "en": "Masfut",
+      "slug": "masfut"
+    },
+    "code": {
+      "id": "AE04_masfut",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE04",
+      "level": 1,
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE04",
+        "level": 1,
+        "name": {
+          "local": "عجمان",
+          "en": "Ajman",
+          "slug": "ajman"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.815",
+      "lon": "56.097"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

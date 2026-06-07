@@ -1,0 +1,59 @@
+# Sharjah — United Arab Emirates Administrative Divisions
+
+> 10 citys
+> Code: AE03
+> Coordinates: 25.329, 55.289
+> Last updated: 2026-06-07. License: CC-BY-4.0.
+
+## Citys
+
+### البطائح (Al Bataeh)
+
+Code: AE03_al-bataeh, Coordinates: 25.438, 56.343
+
+
+### الحمرية (Al Hamriyah)
+
+Code: AE03_al-hamriyah, Coordinates: 24.276, 54.787
+
+
+### المدام (Al Madam)
+
+Code: AE03_al-madam, Coordinates: 24.912, 55.776
+
+
+### الذيد (Dhaid)
+
+Code: AE03_dhaid, Coordinates: 25.329, 55.289
+
+
+### دبا الحصن (Dibba Al-Hisn)
+
+Code: AE03_dibba-al-hisn, Coordinates: 25.602, 56.307
+
+
+### كلباء (Kalba)
+
+Code: AE03_kalba, Coordinates: 25.051, 56.354
+
+
+### خورفكان (Khor Fakkan)
+
+Code: AE03_khor-fakkan, Coordinates: 25.349, 56.348
+
+
+### مليحة (Mleiha)
+
+Code: AE03_mleiha, Coordinates: 25.329, 55.289
+
+
+### الشارقة (Sharjah)
+
+Code: AE03_sharjah, Coordinates: 25.346, 55.421
+
+
+### الزبارة (Zubarah)
+
+Code: AE03_zubarah, Coordinates: 25.329, 55.289
+
+

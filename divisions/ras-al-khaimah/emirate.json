@@ -1,0 +1,33 @@
+{
+  "id": "AE06",
+  "level": 1,
+  "level_name": {
+    "local": "إمارة",
+    "en": "Emirate"
+  },
+  "name": {
+    "local": "رأس الخيمة",
+    "en": "Ras Al Khaimah",
+    "slug": "ras-al-khaimah"
+  },
+  "code": {
+    "id": "AE06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.559",
+    "lon": "55.709"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ae/emirates/ras-al-khaimah/",
+    "api": "https://openadmindata.org/api/ae/"
+  }
+}

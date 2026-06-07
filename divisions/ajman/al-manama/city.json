@@ -1,0 +1,45 @@
+{
+  "id": "AE04_al-manama",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "المنامة",
+    "en": "Al Manama",
+    "slug": "al-manama"
+  },
+  "code": {
+    "id": "AE04_al-manama",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE04",
+    "level": 1,
+    "name": {
+      "local": "عجمان",
+      "en": "Ajman",
+      "slug": "ajman"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE04",
+      "level": 1,
+      "name": {
+        "local": "عجمان",
+        "en": "Ajman",
+        "slug": "ajman"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.912",
+    "lon": "55.776"
+  },
+  "metadata": {},
+  "source": {}
+}

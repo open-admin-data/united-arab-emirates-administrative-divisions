@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "United Arab Emirates Administrative Divisions Dataset"
+version: "2026.06"
+date-released: "2026-06-07"
+url: "https://github.com/open-admin-data/united-arab-emirates-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/united-arab-emirates-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - united arab emirates
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of United Arab Emirates's administrative hierarchy:
+  7 emirates, 107 citys.
+  Bilingual with coordinates and postal codes where available.

@@ -1,0 +1,33 @@
+{
+  "id": "AE07",
+  "level": 1,
+  "level_name": {
+    "local": "إمارة",
+    "en": "Emirate"
+  },
+  "name": {
+    "local": "الفجيرة",
+    "en": "Fujairah",
+    "slug": "fujairah"
+  },
+  "code": {
+    "id": "AE07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "city": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "25.264",
+    "lon": "56.178"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ae/emirates/fujairah/",
+    "api": "https://openadmindata.org/api/ae/"
+  }
+}

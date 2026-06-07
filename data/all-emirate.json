@@ -1,0 +1,233 @@
+[
+  {
+    "id": "AE01",
+    "level": 1,
+    "level_name": {
+      "local": "إمارة",
+      "en": "Emirate"
+    },
+    "name": {
+      "local": "أبوظبى",
+      "en": "Abu Dhabi",
+      "slug": "abu-dhabi"
+    },
+    "code": {
+      "id": "AE01",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "city": 29
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "23.896",
+      "lon": "53.774"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ae/emirates/abu-dhabi/",
+      "api": "https://openadmindata.org/api/ae/"
+    }
+  },
+  {
+    "id": "AE02",
+    "level": 1,
+    "level_name": {
+      "local": "إمارة",
+      "en": "Emirate"
+    },
+    "name": {
+      "local": "دبى",
+      "en": "Dubai",
+      "slug": "dubai"
+    },
+    "code": {
+      "id": "AE02",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "city": 33
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.975",
+      "lon": "55.538"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ae/emirates/dubai/",
+      "api": "https://openadmindata.org/api/ae/"
+    }
+  },
+  {
+    "id": "AE03",
+    "level": 1,
+    "level_name": {
+      "local": "إمارة",
+      "en": "Emirate"
+    },
+    "name": {
+      "local": "الشارقة",
+      "en": "Sharjah",
+      "slug": "sharjah"
+    },
+    "code": {
+      "id": "AE03",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "city": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.329",
+      "lon": "55.289"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ae/emirates/sharjah/",
+      "api": "https://openadmindata.org/api/ae/"
+    }
+  },
+  {
+    "id": "AE04",
+    "level": 1,
+    "level_name": {
+      "local": "إمارة",
+      "en": "Emirate"
+    },
+    "name": {
+      "local": "عجمان",
+      "en": "Ajman",
+      "slug": "ajman"
+    },
+    "code": {
+      "id": "AE04",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "city": 3
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.097",
+      "lon": "55.769"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ae/emirates/ajman/",
+      "api": "https://openadmindata.org/api/ae/"
+    }
+  },
+  {
+    "id": "AE05",
+    "level": 1,
+    "level_name": {
+      "local": "إمارة",
+      "en": "Emirate"
+    },
+    "name": {
+      "local": "أم القيوين",
+      "en": "Umm Al Quwain",
+      "slug": "umm-al-quwain"
+    },
+    "code": {
+      "id": "AE05",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "city": 5
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.486",
+      "lon": "55.729"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ae/emirates/umm-al-quwain/",
+      "api": "https://openadmindata.org/api/ae/"
+    }
+  },
+  {
+    "id": "AE06",
+    "level": 1,
+    "level_name": {
+      "local": "إمارة",
+      "en": "Emirate"
+    },
+    "name": {
+      "local": "رأس الخيمة",
+      "en": "Ras Al Khaimah",
+      "slug": "ras-al-khaimah"
+    },
+    "code": {
+      "id": "AE06",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "city": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.559",
+      "lon": "55.709"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ae/emirates/ras-al-khaimah/",
+      "api": "https://openadmindata.org/api/ae/"
+    }
+  },
+  {
+    "id": "AE07",
+    "level": 1,
+    "level_name": {
+      "local": "إمارة",
+      "en": "Emirate"
+    },
+    "name": {
+      "local": "الفجيرة",
+      "en": "Fujairah",
+      "slug": "fujairah"
+    },
+    "code": {
+      "id": "AE07",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "city": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.264",
+      "lon": "56.178"
+    },
+    "metadata": {},
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ae/emirates/fujairah/",
+      "api": "https://openadmindata.org/api/ae/"
+    }
+  }
+]

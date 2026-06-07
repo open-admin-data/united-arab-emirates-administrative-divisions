@@ -1,0 +1,45 @@
+{
+  "id": "AE02_al-quoz",
+  "level": 2,
+  "level_name": {
+    "local": "مدينة",
+    "en": "City"
+  },
+  "name": {
+    "local": "القوز",
+    "en": "Al Quoz",
+    "slug": "al-quoz"
+  },
+  "code": {
+    "id": "AE02_al-quoz",
+    "iso": null
+  },
+  "parent": {
+    "id": "AE02",
+    "level": 1,
+    "name": {
+      "local": "دبى",
+      "en": "Dubai",
+      "slug": "dubai"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "AE02",
+      "level": 1,
+      "name": {
+        "local": "دبى",
+        "en": "Dubai",
+        "slug": "dubai"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "24.421",
+    "lon": "54.397"
+  },
+  "metadata": {},
+  "source": {}
+}

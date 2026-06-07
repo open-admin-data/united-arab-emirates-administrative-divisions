@@ -1,0 +1,99 @@
+# Ras Al Khaimah — United Arab Emirates Administrative Divisions
+
+> 18 citys
+> Code: AE06
+> Coordinates: 25.559, 55.709
+> Last updated: 2026-06-07. License: CC-BY-4.0.
+
+## Citys
+
+### اذن (Adhen)
+
+Code: AE06_adhen, Coordinates: 25.559, 55.709
+
+
+### الحمرانية (Al Hamraniyah)
+
+Code: AE06_al-hamraniyah, Coordinates: 24.276, 54.787
+
+
+### الجزيرة الحمراء (Al Jazirah Al Hamra)
+
+Code: AE06_al-jazirah-al-hamra, Coordinates: 25.559, 55.709
+
+
+### الجير (Al Jeer)
+
+Code: AE06_al-jeer, Coordinates: 26.036, 56.098
+
+
+### القور (Al Qor)
+
+Code: AE06_al-qor, Coordinates: 25.559, 55.709
+
+
+### القسيدات (Al Qusaidat)
+
+Code: AE06_al-qusaidat, Coordinates: 24.421, 54.397
+
+
+### الرامس (Al Rams)
+
+Code: AE06_al-rams, Coordinates: 24.462, 54.31
+
+
+### أعسمة (Asimah)
+
+Code: AE06_asimah, Coordinates: 25.559, 55.709
+
+
+### الدقداقة (Digdaga)
+
+Code: AE06_digdaga, Coordinates: 25.559, 55.709
+
+
+### غليلة (Ghalilah)
+
+Code: AE06_ghalilah, Coordinates: 25.997, 56.074
+
+
+### الغيل (Ghayl)
+
+Code: AE06_ghayl, Coordinates: 25.559, 55.709
+
+
+### الحويلات (Huwaylat)
+
+Code: AE06_huwaylat, Coordinates: 25.559, 55.709
+
+
+### خت (Khatt)
+
+Code: AE06_khatt, Coordinates: 25.635, 55.988
+
+
+### خور خوير (Khor Khwair)
+
+Code: AE06_khor-khwair, Coordinates: 25.966, 56.054
+
+
+### مسافي (Masafi)
+
+Code: AE06_masafi, Coordinates: 25.559, 55.709
+
+
+### رأس الخيمة (Ras Al Khaimah)
+
+Code: AE06_ras-al-khaimah, Coordinates: 25.774, 55.938
+
+
+### شعم (Sha&#39;am)
+
+Code: AE06_shaam, Coordinates: 26.029, 56.086
+
+
+### وادي شحة (Wadi Shah)
+
+Code: AE06_wadi-shah, Coordinates: 25.559, 55.709
+
+

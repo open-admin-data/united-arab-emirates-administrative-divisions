@@ -1,0 +1,9 @@
+# Data from Open Admin Data (https://openadmindata.org/ae/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/united-arab-emirates-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.emirate,children_count.city,zip_codes,geo.lat,geo.lon,source_url
+AE01,1,إمارة,Emirate,أبوظبى,Abu Dhabi,abu-dhabi,AE01,,,,,,29,,23.896,53.774,https://openadmindata.org/ae/emirates/abu-dhabi/
+AE02,1,إمارة,Emirate,دبى,Dubai,dubai,AE02,,,,,,33,,24.975,55.538,https://openadmindata.org/ae/emirates/dubai/
+AE03,1,إمارة,Emirate,الشارقة,Sharjah,sharjah,AE03,,,,,,10,,25.329,55.289,https://openadmindata.org/ae/emirates/sharjah/
+AE04,1,إمارة,Emirate,عجمان,Ajman,ajman,AE04,,,,,,3,,25.097,55.769,https://openadmindata.org/ae/emirates/ajman/
+AE05,1,إمارة,Emirate,أم القيوين,Umm Al Quwain,umm-al-quwain,AE05,,,,,,5,,25.486,55.729,https://openadmindata.org/ae/emirates/umm-al-quwain/
+AE06,1,إمارة,Emirate,رأس الخيمة,Ras Al Khaimah,ras-al-khaimah,AE06,,,,,,18,,25.559,55.709,https://openadmindata.org/ae/emirates/ras-al-khaimah/
+AE07,1,إمارة,Emirate,الفجيرة,Fujairah,fujairah,AE07,,,,,,9,,25.264,56.178,https://openadmindata.org/ae/emirates/fujairah/

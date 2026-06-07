@@ -1,0 +1,154 @@
+# Abu Dhabi — United Arab Emirates Administrative Divisions
+
+> 29 citys
+> Code: AE01
+> Coordinates: 23.896, 53.774
+> Last updated: 2026-06-07. License: CC-BY-4.0.
+
+## Citys
+
+### أبو الأبيض (Abu al Abyad)
+
+Code: AE01_abu-al-abyad, Coordinates: 24.224, 53.798
+
+
+### أبوظبي (Abu Dhabi)
+
+Code: AE01_abu-dhabi, Coordinates: 24.454, 54.377
+
+
+### مدينة بوابة أبوظبي (Abu Dhabi Gate City)
+
+Code: AE01_abu-dhabi-gate-city, Coordinates: 24.454, 54.377
+
+
+### العين (Al Ain)
+
+Code: AE01_al-ain, Coordinates: 24.225, 55.745
+
+
+### العجبان (Al Ajban)
+
+Code: AE01_al-ajban, Coordinates: 23.896, 53.774
+
+
+### الاريام (Al Aryam)
+
+Code: AE01_al-aryam, Coordinates: 24.312, 54.217
+
+
+### الدانة (Al Danah)
+
+Code: AE01_al-danah, Coordinates: 24.485, 54.37
+
+
+### الفقع (Al Faqa)
+
+Code: AE01_al-faqa, Coordinates: 24.337, 54.997
+
+
+### المرفأ (Al Mirfa)
+
+Code: AE01_al-mirfa, Coordinates: 24.624, 54.583
+
+
+### الشامخة (Al Shamkhah)
+
+Code: AE01_al-shamkhah, Coordinates: 24.378, 54.704
+
+
+### الشويب (Al Shuwaib)
+
+Code: AE01_al-shuwaib, Coordinates: 24.378, 54.704
+
+
+### اليحر (Al Yahar)
+
+Code: AE01_al-yahar, Coordinates: 24.178, 51.995
+
+
+### بني ياس (Baniyas)
+
+Code: AE01_baniyas, Coordinates: 23.896, 53.774
+
+
+### دلما (Dalma)
+
+Code: AE01_dalma, Coordinates: 23.896, 53.774
+
+
+### غياثي (Ghayathi)
+
+Code: AE01_ghayathi, Coordinates: 23.896, 53.774
+
+
+### حبشان (Habshan)
+
+Code: AE01_habshan, Coordinates: 23.896, 53.774
+
+
+### مدينة خليفة (Khalifa City)
+
+Code: AE01_khalifa-city, Coordinates: 24.42, 54.575
+
+
+### C مدينة خليفة (Khalifa City C)
+
+Code: AE01_khalifa-city-c, Coordinates: 24.697, 54.894
+
+
+### واحة ليوا (Liwa Oasis)
+
+Code: AE01_liwa-oasis, Coordinates: 23.896, 53.774
+
+
+### مدينة زايد (Madinat Zayed)
+
+Code: AE01_madinat-zayed, Coordinates: 23.896, 53.774
+
+
+### مروح (Marawah)
+
+Code: AE01_marawah, Coordinates: 23.896, 53.774
+
+
+### مدينة مصدر (Masdar City)
+
+Code: AE01_masdar-city, Coordinates: 23.896, 53.774
+
+
+### مدينة محمد بن زايد (Mohammed Bin Zayed City)
+
+Code: AE01_mohammed-bin-zayed-city, Coordinates: 24.34, 54.552
+
+
+### مصفح (Mussaffah)
+
+Code: AE01_mussaffah, Coordinates: 23.896, 53.774
+
+
+### نهيل (Nahil)
+
+Code: AE01_nahil, Coordinates: 23.896, 53.774
+
+
+### الرويس (Ruwais)
+
+Code: AE01_ruwais, Coordinates: 23.896, 53.774
+
+
+### مدينة شخبوط (Shakhbout City)
+
+Code: AE01_shakhbout-city, Coordinates: 24.359, 54.632
+
+
+### السلع (Sila)
+
+Code: AE01_sila, Coordinates: 23.896, 53.774
+
+
+### سويحان (Sweihan)
+
+Code: AE01_sweihan, Coordinates: 23.896, 53.774
+
+

@@ -1,0 +1,407 @@
+[
+  {
+    "id": "AE07_al-badiyah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "البدية",
+      "en": "Al Badiyah",
+      "slug": "al-badiyah"
+    },
+    "code": {
+      "id": "AE07_al-badiyah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.438",
+      "lon": "56.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_al-bithnah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "البثنة",
+      "en": "Al Bithnah",
+      "slug": "al-bithnah"
+    },
+    "code": {
+      "id": "AE07_al-bithnah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.187",
+      "lon": "54.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_al-halah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الحلاه",
+      "en": "Al Halah",
+      "slug": "al-halah"
+    },
+    "code": {
+      "id": "AE07_al-halah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "24.276",
+      "lon": "54.787"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_dadna",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "ضدنا",
+      "en": "Dadna",
+      "slug": "dadna"
+    },
+    "code": {
+      "id": "AE07_dadna",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.523",
+      "lon": "56.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_dibba-al-fujairah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "دبا الفجيرة",
+      "en": "Dibba Al Fujairah",
+      "slug": "dibba-al-fujairah"
+    },
+    "code": {
+      "id": "AE07_dibba-al-fujairah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.602",
+      "lon": "56.307"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_fujairah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "الفجيرة",
+      "en": "Fujairah",
+      "slug": "fujairah"
+    },
+    "code": {
+      "id": "AE07_fujairah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.124",
+      "lon": "56.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_mirbah",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "مربح",
+      "en": "Mirbah",
+      "slug": "mirbah"
+    },
+    "code": {
+      "id": "AE07_mirbah",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.276",
+      "lon": "56.361"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_qidfa",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "قدفع",
+      "en": "Qidfa",
+      "slug": "qidfa"
+    },
+    "code": {
+      "id": "AE07_qidfa",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.264",
+      "lon": "56.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "AE07_wadi-ghub",
+    "level": 2,
+    "level_name": {
+      "local": "مدينة",
+      "en": "City"
+    },
+    "name": {
+      "local": "وادي الغب",
+      "en": "Wadi Ghub",
+      "slug": "wadi-ghub"
+    },
+    "code": {
+      "id": "AE07_wadi-ghub",
+      "iso": null
+    },
+    "parent": {
+      "id": "AE07",
+      "level": 1,
+      "name": {
+        "local": "الفجيرة",
+        "en": "Fujairah",
+        "slug": "fujairah"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "AE07",
+        "level": 1,
+        "name": {
+          "local": "الفجيرة",
+          "en": "Fujairah",
+          "slug": "fujairah"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "25.264",
+      "lon": "56.178"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
